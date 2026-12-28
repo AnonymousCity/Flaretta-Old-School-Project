@@ -1,0 +1,38 @@
+enum bisinfo
+{
+	bOwner[MAX_PLAYER_NAME],
+	bOwnerID,
+	bName[128],
+	bPrice,
+	bType,
+	bLocked,
+	bMoney,
+	bProd,
+	bP[10],
+	bInt,
+	Float:bExtposX,
+	Float:bExtposY,
+	Float:bExtposZ,
+	Float:bExtposA,
+	Float:bIntposX,
+	Float:bIntposY,
+	Float:bIntposZ,
+	Float:bIntposA,
+	bVisit,
+	bRestock,
+	Float:bPointX,
+	Float:bPointY,
+	Float:bPointZ,
+	//Not Saved
+	bPickPoint,
+	Text3D:bLabelPoint,
+	bPickup,
+	bPickup2,
+	bCP,
+	bMap,
+	Text3D:bLabel,
+	bStream[128],
+};
+
+new bData[MAX_BISNIS][bisinfo],
+	Iterator: Bisnis<MAX_BISNIS>;

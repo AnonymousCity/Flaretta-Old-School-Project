@@ -1,0 +1,16 @@
+[14/06/2025 - 17:26:30] - [VEND]: Josse Felle membeli vending id 0 seharga $1!
+[14/06/2025 - 18:31:09] - [VEND]: Josse Felle membeli vending id 0 seharga $1!
+[15/06/2025 - 05:13:08] - [BIZ]: Josse Felle membeli bisnis id 0 seharga $1!
+[19/06/2025 - 19:24:05] - [VEH]: Kayvon Poole membeli kendaraan seharga $,140.00 model Sultan(560)!
+[19/06/2025 - 19:24:13] - [VEH]: Kayvon Poole membeli kendaraan seharga $,110.00 model Stratum(561)!
+[19/06/2025 - 19:24:17] - [VEH]: Kayvon Poole membeli kendaraan seharga $80.00 model Alpha(602)!
+[28/06/2025 - 15:53:12] - [HOUSE]: jejeb membeli rumah id 0 seharga 1!
+[28/06/2025 - 16:31:06] - [BIZ]: jejeb membeli bisnis id 2 seharga 2!
+[02/07/2025 - 18:00:56] - [BIZ]: jejeb membeli bisnis id 3 seharga 2!
+[08/07/2025 - 15:31:03] - [BIZ]: Kayvon Poole membeli bisnis id 4 seharga 1!
+[12/07/2025 - 16:35:49] - [HOUSE]: Kayvon Poole membeli rumah id 9 seharga 1.00!
+[12/07/2025 - 16:35:49] - [HOUSE]: Kayvon Poole membeli rumah id 10 seharga 1.00!
+[12/07/2025 - 16:36:06] - [HOUSE]: Kayvon Poole membeli rumah id 9 seharga 1.00!
+[12/07/2025 - 16:37:44] - [BIZ]: Kayvon Poole membeli bisnis id 6 seharga 1.00!
+[18/07/2025 - 22:30:21] - [HOUSE]: Hytam membeli rumah id 35 seharga 3!
+[22/08/2025 - 22:38:36] - [HOUSE]: Drake membeli rumah id 7 seharga 60,000.00!

@@ -1,0 +1,5279 @@
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[05:16:46] password = ""  (string)
+[05:16:46] 
+[05:16:46] Server Plugins
+[05:16:47] --------------
+[05:16:47]  Loading plugin: crashdetect
+[05:16:48]   CrashDetect plugin 4.19.4
+[05:16:48]   Loaded.
+[05:16:48]  Loading plugin: sscanf
+[05:16:48] 
+[05:16:48]  ===============================
+[05:16:48] 
+[05:16:48]       sscanf plugin loaded.     
+[05:16:48] 
+[05:16:48]          Version: 2.13.8
+[05:16:48] 
+[05:16:48]    (c) 2022 Alex "Y_Less" Cole  
+[05:16:48] 
+[05:16:48]  ===============================
+[05:16:48] 
+[05:16:48]   Loaded.
+[05:16:48]  Loading plugin: streamer
+[05:16:49] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[05:16:49]   Loaded.
+[05:16:49]  Loading plugin: pawncmd
+[05:16:49] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[05:16:49]   Loaded.
+[05:16:49]  Loading plugin: pawn-memory
+[05:16:49] ========================
+[05:16:49] = Memory access plugin =
+[05:16:49] =       Made by BigETI =
+[05:16:49] = Loaded!              =
+[05:16:49] ========================
+[05:16:49]   Loaded.
+[05:16:49]  Loading plugin: mysql
+[05:16:52]  >> plugin.mysql: R41-4 successfully loaded.
+[05:16:52]   Loaded.
+[05:16:52]  Loading plugin: gvar
+[05:16:52] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[05:16:52]   Loaded.
+[05:16:52]  Loading plugin: samp-compat
+[05:16:52]   -- samp-compat for 0.3.7-R2 initialized
+[05:16:52]   Loaded.
+[05:16:52]  Loading plugin: profiler
+[05:16:52]   Profiler plugin 2.15.3
+[05:16:52]   Loaded.
+[05:16:52]  Loading plugin: textdraw-streamer
+[05:16:52] 
+[05:16:52]  =================================
+[05:16:52]  |                               |
+[05:16:52]  |    textdraw-streamer v2.0.3   |
+[05:16:52]  |            Loaded             |
+[05:16:52]  |                               |
+[05:16:52]  |  Coding:                      |
+[05:16:52]  |                               |
+[05:16:52]  |  Burak (Nexor)                |
+[05:16:52]  |                               |
+[05:16:52]  |  Compiled:                    |
+[05:16:52]  |                               |
+[05:16:52]  |  29.09.2023, 16:49:07         |
+[05:16:52]  |                               |
+[05:16:52]  |  Github:                      |
+[05:16:52]  |                               |
+[05:16:52]  |  github.com/nexquery          |
+[05:16:52]  |                               |
+[05:16:52]  |  Discord:                     |
+[05:16:52]  |                               |
+[05:16:52]  |  benburakya - Nexor#4730      |
+[05:16:52]  |                               |
+[05:16:52]  =================================
+[05:16:52] 
+[05:16:52]   Loaded.
+[05:16:52]  Loading plugin: bscrashfix
+[05:16:52] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[05:16:52] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[05:16:52]   Loaded.
+[05:16:52]  Loading plugin: ColAndreas
+[05:16:53] *********************
+[05:16:53] ** Created By:     **
+[05:16:53] ** [uL]Chris42O    **
+[05:16:53] ** [uL]Slice       **
+[05:16:53] ** [uL]Pottus      **
+[05:16:53] *********************
+[05:16:53] No collision data found.
+[05:16:53] *********************
+[05:16:53]   ColAndreas Loaded
+[05:16:53]    v1.4.0
+[05:16:53] *********************
+[05:16:53]   Loaded.
+[05:16:53]  Loaded 12 plugins.
+
+[05:16:53] 
+[05:16:53] Ban list
+[05:16:53] --------
+[05:16:53]  Loaded: samp.ban
+[05:16:53] 
+[05:16:53] 
+[05:16:53] Filterscripts
+[05:16:53] ---------------
+[05:16:53]   Loading filterscript 'Buttons.amx'...
+[05:16:54]   Loading filterscript 'Mapping.amx'...
+[05:16:54]    Greenland Project Mapping
+[05:16:54]   Loaded 2 filterscripts.
+
+[05:16:54]  
+[05:16:54]  
+[05:16:54]  
+[05:16:54]  ======================================= 
+[05:16:54]  |                                     | 
+[05:16:54]  |        YSI version 4.00.0001        | 
+[05:16:54]  |        By Alex "Y_Less" Cole        | 
+[05:16:54]  |                                     | 
+[05:16:54]  ======================================= 
+[05:16:54]  
+[05:16:59] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[05:16:59] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[05:16:59] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[05:16:59] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[05:16:59]  
+[05:16:59] --------------------------------------
+[05:16:59]  Anticheat Nex-AC loaded!
+[05:16:59]  Anticheat version: 1.9.66
+[05:16:59]  Author: Nexius
+[05:16:59] --------------------------------------
+
+[05:16:59] MySQL connection is successful.
+[05:16:59] EnableTirePopping() function is removed.
+[05:16:59] Machine Berhasil Dimuat
+[05:16:59] [Objects]: 28040 Loaded.
+[05:16:59] Number of vehicle models: 8
+[05:17:04] [Server] Loaded Data Server...
+[05:17:04] [Server] 23775 Server Money
+[05:17:04] [Doors]: 35 Loaded.
+[05:17:04] [Houses]: 36 Loaded.
+[05:17:04] [Business]: 10 Loaded.
+[05:17:04] [Lockers]: 8 Loaded.
+[05:17:04] [Gas Station]: 9 Loaded.
+[05:17:04] [ATM]: 5 Loaded.
+[05:17:04] [Gate]: 22 Loaded.
+[05:17:04] [Trees]: 13 Loaded.
+[05:17:04] [Ore]: 35 Loaded.
+[05:17:04] [SpeedCam]: 7 Loaded.
+[05:17:04] [Actor] Number of Actor loaded: 10.
+[05:17:04] [Database: Loaded] toll gate data (11 count)
+[05:17:04] [Garkot]: 9 Loaded.
+[05:17:04] [HUNT-DEERS] 12 Loaded.
+[05:17:04] *** [Database: Loaded] furnstore data (4 count).
+[05:17:04] *** [Database: Loaded] furnobject data (160 count).
+[05:17:04] *** [Database: Loaded] flat data loaded (0 count)
+[05:17:04] *** [Database: Loaded] flat room data loaded (0 count)
+[05:19:42] [connection] incoming connection: 127.0.0.1:49700 id: 0
+[05:19:43] [join] Drake has joined the server (0:127.0.0.1)
+[05:19:52] [OnDialogResponse]: Drake(0) has used dialog id: 55 Listitem: -1
+[05:20:03] [OnDialogResponse]: Drake(0) has used dialog id: 57 Listitem: -1
+[05:20:04] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[05:20:08] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[05:20:08] [nick] Drake nick changed to Morgan_Drake
+[05:20:20] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[05:20:21] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[05:20:21] [textdraw.streamer] DynamicTextDrawShowForPlayer: No such id was found. (textId: 0) (C:\Users\Raihan\Downloads\West Street - Main System\gamemodes\WSRP-Main.pwn:1433)
+[05:21:11] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[05:21:18] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 10
+[05:21:18] [textdraw.streamer] DynamicTextDrawShowForPlayer: No such id was found. (textId: 0) (Modules/System/DIALOG.pwn:146)
+[05:21:22] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[05:21:23] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 1
+[05:21:25] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[05:21:26] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 2
+[05:21:28] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[05:21:29] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 3
+[05:21:33] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[05:21:34] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 1
+[05:22:20] [nick] Morgan_Drake nick changed to Drake
+[05:22:20] [part] Drake has left the server (0:1)
+[05:23:05] [connection] incoming connection: 127.0.0.1:63046 id: 0
+[05:23:05] [join] Drake has joined the server (0:127.0.0.1)
+[05:23:13] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[05:23:13] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[05:23:14] [nick] Drake nick changed to Morgan_Drake
+[05:23:14] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[05:23:14] [Vehicles] Loaded: Morgan_Drake(0)
+[05:23:14] [textdraw.streamer] DynamicTextDrawShowForPlayer: No such id was found. (textId: 0) (C:\Users\Raihan\Downloads\West Street - Main System\gamemodes\WSRP-Main.pwn:1433)
+[05:23:25] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[05:23:37] [nick] Morgan_Drake nick changed to Drake
+[05:23:37] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[05:52:01] password = ""  (string)
+[05:52:01] 
+[05:52:01] Server Plugins
+[05:52:01] --------------
+[05:52:01]  Loading plugin: crashdetect
+[05:52:01]   CrashDetect plugin 4.19.4
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: sscanf
+[05:52:01] 
+[05:52:01]  ===============================
+[05:52:01] 
+[05:52:01]       sscanf plugin loaded.     
+[05:52:01] 
+[05:52:01]          Version: 2.13.8
+[05:52:01] 
+[05:52:01]    (c) 2022 Alex "Y_Less" Cole  
+[05:52:01] 
+[05:52:01]  ===============================
+[05:52:01] 
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: streamer
+[05:52:01] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: pawncmd
+[05:52:01] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: pawn-memory
+[05:52:01] ========================
+[05:52:01] = Memory access plugin =
+[05:52:01] =       Made by BigETI =
+[05:52:01] = Loaded!              =
+[05:52:01] ========================
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: mysql
+[05:52:01]  >> plugin.mysql: R41-4 successfully loaded.
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: gvar
+[05:52:01] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: samp-compat
+[05:52:01]   -- samp-compat for 0.3.7-R2 initialized
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: profiler
+[05:52:01]   Profiler plugin 2.15.3
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: textdraw-streamer
+[05:52:01] 
+[05:52:01]  =================================
+[05:52:01]  |                               |
+[05:52:01]  |    textdraw-streamer v2.0.3   |
+[05:52:01]  |            Loaded             |
+[05:52:01]  |                               |
+[05:52:01]  |  Coding:                      |
+[05:52:01]  |                               |
+[05:52:01]  |  Burak (Nexor)                |
+[05:52:01]  |                               |
+[05:52:01]  |  Compiled:                    |
+[05:52:01]  |                               |
+[05:52:01]  |  29.09.2023, 16:49:07         |
+[05:52:01]  |                               |
+[05:52:01]  |  Github:                      |
+[05:52:01]  |                               |
+[05:52:01]  |  github.com/nexquery          |
+[05:52:01]  |                               |
+[05:52:01]  |  Discord:                     |
+[05:52:01]  |                               |
+[05:52:01]  |  benburakya - Nexor#4730      |
+[05:52:01]  |                               |
+[05:52:01]  =================================
+[05:52:01] 
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: bscrashfix
+[05:52:01] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[05:52:01] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[05:52:01]   Loaded.
+[05:52:01]  Loading plugin: ColAndreas
+[05:52:01] *********************
+[05:52:01] ** Created By:     **
+[05:52:01] ** [uL]Chris42O    **
+[05:52:01] ** [uL]Slice       **
+[05:52:01] ** [uL]Pottus      **
+[05:52:01] *********************
+[05:52:02] No collision data found.
+[05:52:02] *********************
+[05:52:02]   ColAndreas Loaded
+[05:52:02]    v1.4.0
+[05:52:02] *********************
+[05:52:02]   Loaded.
+[05:52:02]  Loaded 12 plugins.
+
+[05:52:02] 
+[05:52:02] Ban list
+[05:52:02] --------
+[05:52:02]  Loaded: samp.ban
+[05:52:02] 
+[05:52:02] 
+[05:52:02] Filterscripts
+[05:52:02] ---------------
+[05:52:02]   Loading filterscript 'Buttons.amx'...
+[05:52:03]   Loading filterscript 'Mapping.amx'...
+[05:52:04]    Greenland Project Mapping
+[05:52:04]   Loaded 2 filterscripts.
+
+[05:52:04]  
+[05:52:04]  
+[05:52:04]  
+[05:52:04]  ======================================= 
+[05:52:04]  |                                     | 
+[05:52:05]  |        YSI version 4.00.0001        | 
+[05:52:05]  |        By Alex "Y_Less" Cole        | 
+[05:52:05]  |                                     | 
+[05:52:05]  ======================================= 
+[05:52:05]  
+[05:52:11] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[05:52:11] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[05:52:11] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[05:52:11] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[05:52:11]  
+[05:52:11] --------------------------------------
+[05:52:11]  Anticheat Nex-AC loaded!
+[05:52:11]  Anticheat version: 1.9.66
+[05:52:11]  Author: Nexius
+[05:52:11] --------------------------------------
+
+[05:52:12] MySQL connection is successful.
+[05:52:12] EnableTirePopping() function is removed.
+[05:52:12] Machine Berhasil Dimuat
+[05:52:12] [Objects]: 28040 Loaded.
+[05:52:12] Number of vehicle models: 8
+[05:52:15] [Server] Loaded Data Server...
+[05:52:15] [Server] 23775 Server Money
+[05:52:16] [Doors]: 35 Loaded.
+[05:52:16] [Houses]: 36 Loaded.
+[05:52:16] [Business]: 10 Loaded.
+[05:52:16] [Lockers]: 8 Loaded.
+[05:52:16] [Gas Station]: 9 Loaded.
+[05:52:16] [ATM]: 5 Loaded.
+[05:52:16] [Gate]: 22 Loaded.
+[05:52:16] [Trees]: 13 Loaded.
+[05:52:16] [Ore]: 35 Loaded.
+[05:52:16] [SpeedCam]: 7 Loaded.
+[05:52:16] [Actor] Number of Actor loaded: 10.
+[05:52:16] [Database: Loaded] toll gate data (11 count)
+[05:52:16] [Garkot]: 9 Loaded.
+[05:52:16] [HUNT-DEERS] 12 Loaded.
+[05:52:16] *** [Database: Loaded] furnstore data (4 count).
+[05:52:17] *** [Database: Loaded] furnobject data (160 count).
+[05:52:17] *** [Database: Loaded] flat data loaded (0 count)
+[05:52:17] *** [Database: Loaded] flat room data loaded (0 count)
+[05:52:58] [connection] incoming connection: 127.0.0.1:51970 id: 0
+[05:52:58] [join] Drake has joined the server (0:127.0.0.1)
+[05:53:20] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[05:53:20] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[05:53:22] [nick] Drake nick changed to Morgan_Drake
+[05:53:22] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[05:53:23] [Vehicles] Loaded: Morgan_Drake(0)
+[05:53:24] [textdraw.streamer] DynamicTextDrawShowForPlayer: No such id was found. (textId: 0) (C:\Users\Raihan\Downloads\West Street - Main System\gamemodes\WSRP-Main.pwn:1433)
+[05:53:34] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[05:53:41] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 10
+[05:53:41] [textdraw.streamer] DynamicTextDrawShowForPlayer: No such id was found. (textId: 0) (Modules/System/DIALOG.pwn:146)
+[05:53:56] [OnDialogResponse]: Drake(0) has used dialog id: 328 Listitem: 0
+[05:53:58] [OnDialogResponse]: Drake(0) has used dialog id: 329 Listitem: 3
+[05:53:59] [OnDialogResponse]: Drake(0) has used dialog id: 31 Listitem: -1
+[05:54:50] [chat] [Morgan_Drake]: a
+[05:54:50] [CHAT] Morgan Drake: a
+[05:55:04] [nick] Morgan_Drake nick changed to Drake
+[05:55:05] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[06:06:40] password = ""  (string)
+[06:06:40] 
+[06:06:40] Server Plugins
+[06:06:40] --------------
+[06:06:40]  Loading plugin: crashdetect
+[06:06:40]   CrashDetect plugin 4.19.4
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: sscanf
+[06:06:40] 
+[06:06:40]  ===============================
+[06:06:40] 
+[06:06:40]       sscanf plugin loaded.     
+[06:06:40] 
+[06:06:40]          Version: 2.13.8
+[06:06:40] 
+[06:06:40]    (c) 2022 Alex "Y_Less" Cole  
+[06:06:40] 
+[06:06:40]  ===============================
+[06:06:40] 
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: streamer
+[06:06:40] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: pawncmd
+[06:06:40] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: pawn-memory
+[06:06:40] ========================
+[06:06:40] = Memory access plugin =
+[06:06:40] =       Made by BigETI =
+[06:06:40] = Loaded!              =
+[06:06:40] ========================
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: mysql
+[06:06:40]  >> plugin.mysql: R41-4 successfully loaded.
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: gvar
+[06:06:40] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: samp-compat
+[06:06:40]   -- samp-compat for 0.3.7-R2 initialized
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: profiler
+[06:06:40]   Profiler plugin 2.15.3
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: textdraw-streamer
+[06:06:40] 
+[06:06:40]  =================================
+[06:06:40]  |                               |
+[06:06:40]  |    textdraw-streamer v2.0.3   |
+[06:06:40]  |            Loaded             |
+[06:06:40]  |                               |
+[06:06:40]  |  Coding:                      |
+[06:06:40]  |                               |
+[06:06:40]  |  Burak (Nexor)                |
+[06:06:40]  |                               |
+[06:06:40]  |  Compiled:                    |
+[06:06:40]  |                               |
+[06:06:40]  |  29.09.2023, 16:49:07         |
+[06:06:40]  |                               |
+[06:06:40]  |  Github:                      |
+[06:06:40]  |                               |
+[06:06:40]  |  github.com/nexquery          |
+[06:06:40]  |                               |
+[06:06:40]  |  Discord:                     |
+[06:06:40]  |                               |
+[06:06:40]  |  benburakya - Nexor#4730      |
+[06:06:40]  |                               |
+[06:06:40]  =================================
+[06:06:40] 
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: bscrashfix
+[06:06:40] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[06:06:40] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[06:06:40]   Loaded.
+[06:06:40]  Loading plugin: ColAndreas
+[06:06:40] *********************
+[06:06:40] ** Created By:     **
+[06:06:40] ** [uL]Chris42O    **
+[06:06:40] ** [uL]Slice       **
+[06:06:40] ** [uL]Pottus      **
+[06:06:40] *********************
+[06:06:40] No collision data found.
+[06:06:40] *********************
+[06:06:40]   ColAndreas Loaded
+[06:06:40]    v1.4.0
+[06:06:40] *********************
+[06:06:40]   Loaded.
+[06:06:40]  Loaded 12 plugins.
+
+[06:06:40] 
+[06:06:40] Ban list
+[06:06:40] --------
+[06:06:40]  Loaded: samp.ban
+[06:06:40] 
+[06:06:40] 
+[06:06:40] Filterscripts
+[06:06:40] ---------------
+[06:06:40]   Loading filterscript 'Buttons.amx'...
+[06:06:40]   Loading filterscript 'Mapping.amx'...
+[06:06:40]    Greenland Project Mapping
+[06:06:40]   Loaded 2 filterscripts.
+
+[06:06:40]  
+[06:06:40]  
+[06:06:40]  
+[06:06:40]  ======================================= 
+[06:06:40]  |                                     | 
+[06:06:40]  |        YSI version 4.00.0001        | 
+[06:06:40]  |        By Alex "Y_Less" Cole        | 
+[06:06:40]  |                                     | 
+[06:06:40]  ======================================= 
+[06:06:40]  
+[06:06:46] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[06:06:46] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[06:06:46] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[06:06:46] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[06:06:46]  
+[06:06:46] --------------------------------------
+[06:06:46]  Anticheat Nex-AC loaded!
+[06:06:46]  Anticheat version: 1.9.66
+[06:06:46]  Author: Nexius
+[06:06:46] --------------------------------------
+
+[06:06:46] MySQL connection is successful.
+[06:06:46] EnableTirePopping() function is removed.
+[06:06:46] Machine Berhasil Dimuat
+[06:06:46] [Objects]: 28040 Loaded.
+[06:06:46] Number of vehicle models: 8
+[06:06:46] [Server] Loaded Data Server...
+[06:06:46] [Server] 23775 Server Money
+[06:06:46] [Doors]: 35 Loaded.
+[06:06:46] [Houses]: 36 Loaded.
+[06:06:46] [Business]: 10 Loaded.
+[06:06:46] [Lockers]: 8 Loaded.
+[06:06:46] [Gas Station]: 9 Loaded.
+[06:06:46] [ATM]: 5 Loaded.
+[06:06:47] [Gate]: 22 Loaded.
+[06:06:47] [Trees]: 13 Loaded.
+[06:06:47] [Ore]: 35 Loaded.
+[06:06:47] [SpeedCam]: 7 Loaded.
+[06:06:47] [Actor] Number of Actor loaded: 10.
+[06:06:47] [Database: Loaded] toll gate data (11 count)
+[06:06:47] [Garkot]: 9 Loaded.
+[06:06:47] [HUNT-DEERS] 12 Loaded.
+[06:06:47] *** [Database: Loaded] furnstore data (4 count).
+[06:06:47] *** [Database: Loaded] furnobject data (160 count).
+[06:06:47] *** [Database: Loaded] flat data loaded (0 count)
+[06:06:47] *** [Database: Loaded] flat room data loaded (0 count)
+[06:07:55] [connection] incoming connection: 127.0.0.1:53377 id: 0
+[06:07:56] [join] Drake has joined the server (0:127.0.0.1)
+[06:08:03] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[06:08:03] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[06:08:05] [nick] Drake nick changed to Morgan_Drake
+[06:08:05] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[06:08:05] [Vehicles] Loaded: Morgan_Drake(0)
+[06:08:17] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[06:08:23] [nick] Morgan_Drake nick changed to Drake
+[06:08:23] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[06:10:09] password = ""  (string)
+[06:10:09] 
+[06:10:09] Server Plugins
+[06:10:09] --------------
+[06:10:09]  Loading plugin: crashdetect
+[06:10:09]   CrashDetect plugin 4.19.4
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: sscanf
+[06:10:09] 
+[06:10:09]  ===============================
+[06:10:09] 
+[06:10:09]       sscanf plugin loaded.     
+[06:10:09] 
+[06:10:09]          Version: 2.13.8
+[06:10:09] 
+[06:10:09]    (c) 2022 Alex "Y_Less" Cole  
+[06:10:09] 
+[06:10:09]  ===============================
+[06:10:09] 
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: streamer
+[06:10:09] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: pawncmd
+[06:10:09] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: pawn-memory
+[06:10:09] ========================
+[06:10:09] = Memory access plugin =
+[06:10:09] =       Made by BigETI =
+[06:10:09] = Loaded!              =
+[06:10:09] ========================
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: mysql
+[06:10:09]  >> plugin.mysql: R41-4 successfully loaded.
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: gvar
+[06:10:09] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: samp-compat
+[06:10:09]   -- samp-compat for 0.3.7-R2 initialized
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: profiler
+[06:10:09]   Profiler plugin 2.15.3
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: textdraw-streamer
+[06:10:09] 
+[06:10:09]  =================================
+[06:10:09]  |                               |
+[06:10:09]  |    textdraw-streamer v2.0.3   |
+[06:10:09]  |            Loaded             |
+[06:10:09]  |                               |
+[06:10:09]  |  Coding:                      |
+[06:10:09]  |                               |
+[06:10:09]  |  Burak (Nexor)                |
+[06:10:09]  |                               |
+[06:10:09]  |  Compiled:                    |
+[06:10:09]  |                               |
+[06:10:09]  |  29.09.2023, 16:49:07         |
+[06:10:09]  |                               |
+[06:10:09]  |  Github:                      |
+[06:10:09]  |                               |
+[06:10:09]  |  github.com/nexquery          |
+[06:10:09]  |                               |
+[06:10:09]  |  Discord:                     |
+[06:10:09]  |                               |
+[06:10:09]  |  benburakya - Nexor#4730      |
+[06:10:09]  |                               |
+[06:10:09]  =================================
+[06:10:09] 
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: bscrashfix
+[06:10:09] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[06:10:09] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[06:10:09]   Loaded.
+[06:10:09]  Loading plugin: ColAndreas
+[06:10:09] *********************
+[06:10:09] ** Created By:     **
+[06:10:09] ** [uL]Chris42O    **
+[06:10:09] ** [uL]Slice       **
+[06:10:09] ** [uL]Pottus      **
+[06:10:09] *********************
+[06:10:09] No collision data found.
+[06:10:09] *********************
+[06:10:09]   ColAndreas Loaded
+[06:10:09]    v1.4.0
+[06:10:09] *********************
+[06:10:09]   Loaded.
+[06:10:09]  Loaded 12 plugins.
+
+[06:10:09] 
+[06:10:09] Ban list
+[06:10:09] --------
+[06:10:09]  Loaded: samp.ban
+[06:10:09] 
+[06:10:09] 
+[06:10:09] Filterscripts
+[06:10:09] ---------------
+[06:10:09]   Loading filterscript 'Buttons.amx'...
+[06:10:09]   Loading filterscript 'Mapping.amx'...
+[06:10:09]    Greenland Project Mapping
+[06:10:09]   Loaded 2 filterscripts.
+
+[06:10:10]  
+[06:10:10]  
+[06:10:10]  
+[06:10:10]  ======================================= 
+[06:10:10]  |                                     | 
+[06:10:10]  |        YSI version 4.00.0001        | 
+[06:10:10]  |        By Alex "Y_Less" Cole        | 
+[06:10:10]  |                                     | 
+[06:10:10]  ======================================= 
+[06:10:10]  
+[06:10:15] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[06:10:15] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[06:10:15] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[06:10:15] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[06:10:15]  
+[06:10:15] --------------------------------------
+[06:10:15]  Anticheat Nex-AC loaded!
+[06:10:15]  Anticheat version: 1.9.66
+[06:10:15]  Author: Nexius
+[06:10:15] --------------------------------------
+
+[06:10:15] MySQL connection is successful.
+[06:10:15] EnableTirePopping() function is removed.
+[06:10:15] Machine Berhasil Dimuat
+[06:10:15] [Objects]: 28040 Loaded.
+[06:10:15] Number of vehicle models: 8
+[06:10:23] [Server] Loaded Data Server...
+[06:10:23] [Server] 23775 Server Money
+[06:10:23] [Doors]: 35 Loaded.
+[06:10:23] [Houses]: 36 Loaded.
+[06:10:23] [Business]: 10 Loaded.
+[06:10:23] [Lockers]: 8 Loaded.
+[06:10:23] [Gas Station]: 9 Loaded.
+[06:10:23] [ATM]: 5 Loaded.
+[06:10:23] [Gate]: 22 Loaded.
+[06:10:23] [Trees]: 13 Loaded.
+[06:10:23] [Ore]: 35 Loaded.
+[06:10:23] [SpeedCam]: 7 Loaded.
+[06:10:23] [Actor] Number of Actor loaded: 10.
+[06:10:23] [Database: Loaded] toll gate data (11 count)
+[06:10:23] [Garkot]: 9 Loaded.
+[06:10:23] [HUNT-DEERS] 12 Loaded.
+[06:10:23] *** [Database: Loaded] furnstore data (4 count).
+[06:10:23] *** [Database: Loaded] furnobject data (160 count).
+[06:10:23] *** [Database: Loaded] flat data loaded (0 count)
+[06:10:23] *** [Database: Loaded] flat room data loaded (0 count)
+[06:12:55] [connection] incoming connection: 127.0.0.1:56443 id: 0
+[06:12:55] [join] Drake has joined the server (0:127.0.0.1)
+[06:13:07] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[06:13:07] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[06:13:08] [nick] Drake nick changed to Morgan_Drake
+[06:13:08] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[06:13:08] [Vehicles] Loaded: Morgan_Drake(0)
+[06:13:25] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[06:13:36] [nick] Morgan_Drake nick changed to Drake
+[06:13:36] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[22:12:22] password = ""  (string)
+[22:12:22] 
+[22:12:22] Server Plugins
+[22:12:22] --------------
+[22:12:22]  Loading plugin: crashdetect
+[22:12:23]   CrashDetect plugin 4.19.4
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: sscanf
+[22:12:23] 
+[22:12:23]  ===============================
+[22:12:23] 
+[22:12:23]       sscanf plugin loaded.     
+[22:12:23] 
+[22:12:23]          Version: 2.13.8
+[22:12:23] 
+[22:12:23]    (c) 2022 Alex "Y_Less" Cole  
+[22:12:23] 
+[22:12:23]  ===============================
+[22:12:23] 
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: streamer
+[22:12:23] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: pawncmd
+[22:12:23] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: pawn-memory
+[22:12:23] ========================
+[22:12:23] = Memory access plugin =
+[22:12:23] =       Made by BigETI =
+[22:12:23] = Loaded!              =
+[22:12:23] ========================
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: mysql
+[22:12:23]  >> plugin.mysql: R41-4 successfully loaded.
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: gvar
+[22:12:23] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: samp-compat
+[22:12:23]   -- samp-compat for 0.3.7-R2 initialized
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: profiler
+[22:12:23]   Profiler plugin 2.15.3
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: textdraw-streamer
+[22:12:23] 
+[22:12:23]  =================================
+[22:12:23]  |                               |
+[22:12:23]  |    textdraw-streamer v2.0.3   |
+[22:12:23]  |            Loaded             |
+[22:12:23]  |                               |
+[22:12:23]  |  Coding:                      |
+[22:12:23]  |                               |
+[22:12:23]  |  Burak (Nexor)                |
+[22:12:23]  |                               |
+[22:12:23]  |  Compiled:                    |
+[22:12:23]  |                               |
+[22:12:23]  |  29.09.2023, 16:49:07         |
+[22:12:23]  |                               |
+[22:12:23]  |  Github:                      |
+[22:12:23]  |                               |
+[22:12:23]  |  github.com/nexquery          |
+[22:12:23]  |                               |
+[22:12:23]  |  Discord:                     |
+[22:12:23]  |                               |
+[22:12:23]  |  benburakya - Nexor#4730      |
+[22:12:23]  |                               |
+[22:12:23]  =================================
+[22:12:23] 
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: bscrashfix
+[22:12:23] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[22:12:23] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[22:12:23]   Loaded.
+[22:12:23]  Loading plugin: ColAndreas
+[22:12:23] *********************
+[22:12:23] ** Created By:     **
+[22:12:23] ** [uL]Chris42O    **
+[22:12:23] ** [uL]Slice       **
+[22:12:23] ** [uL]Pottus      **
+[22:12:23] *********************
+[22:12:23] No collision data found.
+[22:12:23] *********************
+[22:12:23]   ColAndreas Loaded
+[22:12:23]    v1.4.0
+[22:12:23] *********************
+[22:12:23]   Loaded.
+[22:12:23]  Loaded 12 plugins.
+
+[22:12:23] 
+[22:12:23] Ban list
+[22:12:23] --------
+[22:12:23]  Loaded: samp.ban
+[22:12:23] 
+[22:12:23] 
+[22:12:23] Filterscripts
+[22:12:23] ---------------
+[22:12:23]   Loading filterscript 'Buttons.amx'...
+[22:12:23]   Loading filterscript 'Mapping.amx'...
+[22:12:23]    Greenland Project Mapping
+[22:12:23]   Loaded 2 filterscripts.
+
+[22:12:23]  
+[22:12:23]  
+[22:12:23]  
+[22:12:23]  ======================================= 
+[22:12:23]  |                                     | 
+[22:12:23]  |        YSI version 4.00.0001        | 
+[22:12:23]  |        By Alex "Y_Less" Cole        | 
+[22:12:23]  |                                     | 
+[22:12:23]  ======================================= 
+[22:12:23]  
+[22:12:29] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[22:12:29] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[22:12:29] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[22:12:29] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[22:12:29]  
+[22:12:29] --------------------------------------
+[22:12:29]  Anticheat Nex-AC loaded!
+[22:12:29]  Anticheat version: 1.9.66
+[22:12:29]  Author: Nexius
+[22:12:29] --------------------------------------
+
+[22:12:30] MySQL connection is successful.
+[22:12:30] EnableTirePopping() function is removed.
+[22:12:30] Machine Berhasil Dimuat
+[22:12:30] [Objects]: 28040 Loaded.
+[22:12:30] Number of vehicle models: 8
+[22:12:45] [Server] Loaded Data Server...
+[22:12:45] [Server] 23775 Server Money
+[22:12:45] [Doors]: 35 Loaded.
+[22:12:45] [Houses]: 36 Loaded.
+[22:12:45] [Business]: 10 Loaded.
+[22:12:45] [Lockers]: 8 Loaded.
+[22:12:45] [Gas Station]: 9 Loaded.
+[22:12:45] [ATM]: 5 Loaded.
+[22:12:45] [Gate]: 22 Loaded.
+[22:12:45] [Trees]: 13 Loaded.
+[22:12:45] [Ore]: 35 Loaded.
+[22:12:45] [SpeedCam]: 7 Loaded.
+[22:12:45] [Actor] Number of Actor loaded: 10.
+[22:12:45] [Database: Loaded] toll gate data (11 count)
+[22:12:45] [Garkot]: 9 Loaded.
+[22:12:45] [HUNT-DEERS] 12 Loaded.
+[22:12:45] *** [Database: Loaded] furnstore data (4 count).
+[22:12:45] *** [Database: Loaded] furnobject data (160 count).
+[22:12:45] *** [Database: Loaded] flat data loaded (0 count)
+[22:12:45] *** [Database: Loaded] flat room data loaded (0 count)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[22:13:11] password = ""  (string)
+[22:13:11] 
+[22:13:11] Server Plugins
+[22:13:11] --------------
+[22:13:11]  Loading plugin: crashdetect
+[22:13:11]   CrashDetect plugin 4.19.4
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: sscanf
+[22:13:11] 
+[22:13:11]  ===============================
+[22:13:11] 
+[22:13:11]       sscanf plugin loaded.     
+[22:13:11] 
+[22:13:11]          Version: 2.13.8
+[22:13:11] 
+[22:13:11]    (c) 2022 Alex "Y_Less" Cole  
+[22:13:11] 
+[22:13:11]  ===============================
+[22:13:11] 
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: streamer
+[22:13:11] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: pawncmd
+[22:13:11] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: pawn-memory
+[22:13:11] ========================
+[22:13:11] = Memory access plugin =
+[22:13:11] =       Made by BigETI =
+[22:13:11] = Loaded!              =
+[22:13:11] ========================
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: mysql
+[22:13:11]  >> plugin.mysql: R41-4 successfully loaded.
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: gvar
+[22:13:11] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: samp-compat
+[22:13:11]   -- samp-compat for 0.3.7-R2 initialized
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: profiler
+[22:13:11]   Profiler plugin 2.15.3
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: textdraw-streamer
+[22:13:11] 
+[22:13:11]  =================================
+[22:13:11]  |                               |
+[22:13:11]  |    textdraw-streamer v2.0.3   |
+[22:13:11]  |            Loaded             |
+[22:13:11]  |                               |
+[22:13:11]  |  Coding:                      |
+[22:13:11]  |                               |
+[22:13:11]  |  Burak (Nexor)                |
+[22:13:11]  |                               |
+[22:13:11]  |  Compiled:                    |
+[22:13:11]  |                               |
+[22:13:11]  |  29.09.2023, 16:49:07         |
+[22:13:11]  |                               |
+[22:13:11]  |  Github:                      |
+[22:13:11]  |                               |
+[22:13:11]  |  github.com/nexquery          |
+[22:13:11]  |                               |
+[22:13:11]  |  Discord:                     |
+[22:13:11]  |                               |
+[22:13:11]  |  benburakya - Nexor#4730      |
+[22:13:11]  |                               |
+[22:13:11]  =================================
+[22:13:11] 
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: bscrashfix
+[22:13:11] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[22:13:11] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[22:13:11]   Loaded.
+[22:13:11]  Loading plugin: ColAndreas
+[22:13:11] *********************
+[22:13:11] ** Created By:     **
+[22:13:11] ** [uL]Chris42O    **
+[22:13:11] ** [uL]Slice       **
+[22:13:11] ** [uL]Pottus      **
+[22:13:11] *********************
+[22:13:11] No collision data found.
+[22:13:11] *********************
+[22:13:11]   ColAndreas Loaded
+[22:13:11]    v1.4.0
+[22:13:11] *********************
+[22:13:11]   Loaded.
+[22:13:11]  Loaded 12 plugins.
+
+[22:13:11] 
+[22:13:11] Ban list
+[22:13:11] --------
+[22:13:11]  Loaded: samp.ban
+[22:13:11] 
+[22:13:11] 
+[22:13:11] Filterscripts
+[22:13:11] ---------------
+[22:13:11]   Loading filterscript 'Buttons.amx'...
+[22:13:11]   Loading filterscript 'Mapping.amx'...
+[22:13:11]    Greenland Project Mapping
+[22:13:11]   Loaded 2 filterscripts.
+
+[22:13:11]  
+[22:13:11]  
+[22:13:11]  
+[22:13:11]  ======================================= 
+[22:13:11]  |                                     | 
+[22:13:11]  |        YSI version 4.00.0001        | 
+[22:13:11]  |        By Alex "Y_Less" Cole        | 
+[22:13:11]  |                                     | 
+[22:13:11]  ======================================= 
+[22:13:11]  
+[22:13:17] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[22:13:17] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[22:13:17] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[22:13:17] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[22:13:17]  
+[22:13:17] --------------------------------------
+[22:13:17]  Anticheat Nex-AC loaded!
+[22:13:17]  Anticheat version: 1.9.66
+[22:13:17]  Author: Nexius
+[22:13:17] --------------------------------------
+
+[22:13:17] MySQL connection is successful.
+[22:13:17] EnableTirePopping() function is removed.
+[22:13:17] Machine Berhasil Dimuat
+[22:13:17] [Objects]: 28040 Loaded.
+[22:13:17] Number of vehicle models: 8
+[22:13:17] [Server] Loaded Data Server...
+[22:13:17] [Server] 23775 Server Money
+[22:13:17] [Doors]: 35 Loaded.
+[22:13:17] [Houses]: 36 Loaded.
+[22:13:17] [Business]: 10 Loaded.
+[22:13:17] [Lockers]: 8 Loaded.
+[22:13:17] [Gas Station]: 9 Loaded.
+[22:13:17] [ATM]: 5 Loaded.
+[22:13:17] [Gate]: 22 Loaded.
+[22:13:17] [Trees]: 13 Loaded.
+[22:13:17] [Ore]: 35 Loaded.
+[22:13:17] [SpeedCam]: 7 Loaded.
+[22:13:17] [Actor] Number of Actor loaded: 10.
+[22:13:17] [Database: Loaded] toll gate data (11 count)
+[22:13:17] [Garkot]: 9 Loaded.
+[22:13:17] [HUNT-DEERS] 12 Loaded.
+[22:13:17] *** [Database: Loaded] furnstore data (4 count).
+[22:13:17] *** [Database: Loaded] furnobject data (160 count).
+[22:13:17] *** [Database: Loaded] flat data loaded (0 count)
+[22:13:17] *** [Database: Loaded] flat room data loaded (0 count)
+[22:16:37] [connection] incoming connection: 127.0.0.1:57256 id: 0
+[22:16:38] [join] Drake has joined the server (0:127.0.0.1)
+[22:16:54] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[22:16:54] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[22:16:55] [nick] Drake nick changed to Morgan_Drake
+[22:16:55] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[22:16:55] [Vehicles] Loaded: Morgan_Drake(0)
+[22:17:04] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:17:16] [nick] Morgan_Drake nick changed to Drake
+[22:23:41] AdminCommandLog: logstr detected necessary, escaped from '100000000' to '100000000'
+[22:24:11] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 1
+[22:25:07] [part] Drake has left the server (0:0)
+[22:25:39] [connection] incoming connection: 127.0.0.1:59225 id: 0
+[22:25:39] [join] Drake has joined the server (0:127.0.0.1)
+[22:25:49] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[22:25:49] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[22:25:52] [nick] Drake nick changed to Morgan_Drake
+[22:25:52] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[22:25:52] [Vehicles] Loaded: Morgan_Drake(0)
+[22:26:01] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:26:06] [nick] Morgan_Drake nick changed to Drake
+[22:26:19] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[22:27:04] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 1
+[22:29:22] [OnDialogResponse]: Drake(0) has used dialog id: 163 Listitem: 11
+[22:29:24] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:29:29] [nick] Drake nick changed to Morgan_Drake
+[22:30:40] sscanf warning (./Modules/Feature/Suite/Command.inc:141): "Format specifier does not match parameter count: d."
+[22:30:50] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[22:31:02] [nick] Morgan_Drake nick changed to Drake
+[22:31:08] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 1
+[22:31:13] [OnDialogResponse]: Drake(0) has used dialog id: 61 Listitem: -1
+[22:31:59] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[22:32:00] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 0
+[22:32:49] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:32:59] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:33:01] [OnDialogResponse]: Drake(0) has used dialog id: 66 Listitem: 0
+[22:33:27] [debug] Run time error 4: "Array index out of bounds"
+[22:33:27] [debug]  Attempted to read/write array element at index 65535 in array of size 100
+[22:33:27] [debug] AMX backtrace:
+[22:33:27] [debug] #0 004c0a58 in public pc_cmd_agive (playerid=0, params[]=@0486cd5c "0 gps 1") at Modules/Commands/ADMIN.pwn:3497
+[22:33:27] [Pawn.CMD] HandleCommand: Call: amx function (7) error 4
+[22:33:37] [debug] Run time error 4: "Array index out of bounds"
+[22:33:37] [debug]  Attempted to read/write array element at index 65535 in array of size 100
+[22:33:37] [debug] AMX backtrace:
+[22:33:37] [debug] #0 004c0a58 in public pc_cmd_agive (playerid=0, params[]=@0486cd5c "0 gps 1") at Modules/Commands/ADMIN.pwn:3497
+[22:33:37] [Pawn.CMD] HandleCommand: Call: amx function (7) error 4
+[22:34:10] [nick] Drake nick changed to Morgan_Drake
+[22:34:17] [OnDialogResponse]: Drake(0) has used dialog id: 163 Listitem: 11
+[22:34:19] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:35:03] [OnDialogResponse]: Drake(0) has used dialog id: 37 Listitem: 0
+[22:35:06] [OnDialogResponse]: Drake(0) has used dialog id: 32 Listitem: 3
+[22:35:08] [OnDialogResponse]: Drake(0) has used dialog id: 38 Listitem: 0
+[22:35:09] [OnDialogResponse]: Drake(0) has used dialog id: 39 Listitem: -1
+[22:35:10] [OnDialogResponse]: Drake(0) has used dialog id: 38 Listitem: 0
+[22:35:11] [OnDialogResponse]: Drake(0) has used dialog id: 32 Listitem: 0
+[22:37:44] [nick] Morgan_Drake nick changed to Drake
+[22:39:00] [OnDialogResponse]: Drake(0) has used dialog id: 84 Listitem: 2
+[22:39:28] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:02:10] password = ""  (string)
+[23:02:10] 
+[23:02:10] Server Plugins
+[23:02:10] --------------
+[23:02:10]  Loading plugin: crashdetect
+[23:02:10]   CrashDetect plugin 4.19.4
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: sscanf
+[23:02:10] 
+[23:02:10]  ===============================
+[23:02:10] 
+[23:02:10]       sscanf plugin loaded.     
+[23:02:10] 
+[23:02:10]          Version: 2.13.8
+[23:02:10] 
+[23:02:10]    (c) 2022 Alex "Y_Less" Cole  
+[23:02:10] 
+[23:02:10]  ===============================
+[23:02:10] 
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: streamer
+[23:02:10] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: pawncmd
+[23:02:10] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: pawn-memory
+[23:02:10] ========================
+[23:02:10] = Memory access plugin =
+[23:02:10] =       Made by BigETI =
+[23:02:10] = Loaded!              =
+[23:02:10] ========================
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: mysql
+[23:02:10]  >> plugin.mysql: R41-4 successfully loaded.
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: gvar
+[23:02:10] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: samp-compat
+[23:02:10]   -- samp-compat for 0.3.7-R2 initialized
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: profiler
+[23:02:10]   Profiler plugin 2.15.3
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: textdraw-streamer
+[23:02:10] 
+[23:02:10]  =================================
+[23:02:10]  |                               |
+[23:02:10]  |    textdraw-streamer v2.0.3   |
+[23:02:10]  |            Loaded             |
+[23:02:10]  |                               |
+[23:02:10]  |  Coding:                      |
+[23:02:10]  |                               |
+[23:02:10]  |  Burak (Nexor)                |
+[23:02:10]  |                               |
+[23:02:10]  |  Compiled:                    |
+[23:02:10]  |                               |
+[23:02:10]  |  29.09.2023, 16:49:07         |
+[23:02:10]  |                               |
+[23:02:10]  |  Github:                      |
+[23:02:10]  |                               |
+[23:02:10]  |  github.com/nexquery          |
+[23:02:10]  |                               |
+[23:02:10]  |  Discord:                     |
+[23:02:10]  |                               |
+[23:02:10]  |  benburakya - Nexor#4730      |
+[23:02:10]  |                               |
+[23:02:10]  =================================
+[23:02:10] 
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: bscrashfix
+[23:02:10] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[23:02:10] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[23:02:10]   Loaded.
+[23:02:10]  Loading plugin: ColAndreas
+[23:02:10] *********************
+[23:02:10] ** Created By:     **
+[23:02:10] ** [uL]Chris42O    **
+[23:02:10] ** [uL]Slice       **
+[23:02:10] ** [uL]Pottus      **
+[23:02:10] *********************
+[23:02:10] No collision data found.
+[23:02:10] *********************
+[23:02:10]   ColAndreas Loaded
+[23:02:10]    v1.4.0
+[23:02:10] *********************
+[23:02:10]   Loaded.
+[23:02:10]  Loaded 12 plugins.
+
+[23:02:10] 
+[23:02:10] Ban list
+[23:02:10] --------
+[23:02:10]  Loaded: samp.ban
+[23:02:10] 
+[23:02:10] 
+[23:02:10] Filterscripts
+[23:02:10] ---------------
+[23:02:10]   Loading filterscript 'Buttons.amx'...
+[23:02:10]   Loading filterscript 'Mapping.amx'...
+[23:02:10]    Greenland Project Mapping
+[23:02:10]   Loaded 2 filterscripts.
+
+[23:02:10]  
+[23:02:10]  
+[23:02:10]  
+[23:02:10]  ======================================= 
+[23:02:10]  |                                     | 
+[23:02:10]  |        YSI version 4.00.0001        | 
+[23:02:10]  |        By Alex "Y_Less" Cole        | 
+[23:02:10]  |                                     | 
+[23:02:10]  ======================================= 
+[23:02:10]  
+[23:02:16] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:02:16] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:02:16] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[23:02:16] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[23:02:16]  
+[23:02:16] --------------------------------------
+[23:02:16]  Anticheat Nex-AC loaded!
+[23:02:16]  Anticheat version: 1.9.66
+[23:02:16]  Author: Nexius
+[23:02:16] --------------------------------------
+
+[23:02:16] MySQL connection is successful.
+[23:02:16] EnableTirePopping() function is removed.
+[23:02:16] Machine Berhasil Dimuat
+[23:02:16] [Objects]: 28040 Loaded.
+[23:02:16] Number of vehicle models: 8
+[23:02:17] [Server] Loaded Data Server...
+[23:02:17] [Server] 5023775 Server Money
+[23:02:17] [Doors]: 35 Loaded.
+[23:02:17] [Houses]: 36 Loaded.
+[23:02:17] [Business]: 10 Loaded.
+[23:02:17] [Lockers]: 8 Loaded.
+[23:02:17] [Gas Station]: 9 Loaded.
+[23:02:17] [ATM]: 5 Loaded.
+[23:02:17] [Gate]: 22 Loaded.
+[23:02:17] [Trees]: 13 Loaded.
+[23:02:17] [Ore]: 35 Loaded.
+[23:02:18] [SpeedCam]: 7 Loaded.
+[23:02:18] [Actor] Number of Actor loaded: 10.
+[23:02:18] [Database: Loaded] toll gate data (11 count)
+[23:02:18] [DEALER] Number of loaded : 1
+[23:02:18] [Garkot]: 9 Loaded.
+[23:02:18] [HUNT-DEERS] 12 Loaded.
+[23:02:18] *** [Database: Loaded] furnstore data (4 count).
+[23:02:18] *** [Database: Loaded] furnobject data (160 count).
+[23:02:18] *** [Database: Loaded] flat data loaded (2 count)
+[23:02:18] *** [Database: Loaded] flat room data loaded (1 count)
+[23:03:03] [connection] incoming connection: 127.0.0.1:54744 id: 0
+[23:03:04] [join] Drake has joined the server (0:127.0.0.1)
+[23:03:10] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[23:03:10] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[23:03:10] [nick] Drake nick changed to Morgan_Drake
+[23:03:10] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[23:03:11] [Vehicles] Loaded: Morgan_Drake(0)
+[23:03:21] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[23:03:29] [nick] Morgan_Drake nick changed to Drake
+[23:03:40] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:08:53] password = ""  (string)
+[23:08:53] 
+[23:08:53] Server Plugins
+[23:08:53] --------------
+[23:08:53]  Loading plugin: crashdetect
+[23:08:53]   CrashDetect plugin 4.19.4
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: sscanf
+[23:08:53] 
+[23:08:53]  ===============================
+[23:08:53] 
+[23:08:53]       sscanf plugin loaded.     
+[23:08:53] 
+[23:08:53]          Version: 2.13.8
+[23:08:53] 
+[23:08:53]    (c) 2022 Alex "Y_Less" Cole  
+[23:08:53] 
+[23:08:53]  ===============================
+[23:08:53] 
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: streamer
+[23:08:53] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: pawncmd
+[23:08:53] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: pawn-memory
+[23:08:53] ========================
+[23:08:53] = Memory access plugin =
+[23:08:53] =       Made by BigETI =
+[23:08:53] = Loaded!              =
+[23:08:53] ========================
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: mysql
+[23:08:53]  >> plugin.mysql: R41-4 successfully loaded.
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: gvar
+[23:08:53] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: samp-compat
+[23:08:53]   -- samp-compat for 0.3.7-R2 initialized
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: profiler
+[23:08:53]   Profiler plugin 2.15.3
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: textdraw-streamer
+[23:08:53] 
+[23:08:53]  =================================
+[23:08:53]  |                               |
+[23:08:53]  |    textdraw-streamer v2.0.3   |
+[23:08:53]  |            Loaded             |
+[23:08:53]  |                               |
+[23:08:53]  |  Coding:                      |
+[23:08:53]  |                               |
+[23:08:53]  |  Burak (Nexor)                |
+[23:08:53]  |                               |
+[23:08:53]  |  Compiled:                    |
+[23:08:53]  |                               |
+[23:08:53]  |  29.09.2023, 16:49:07         |
+[23:08:53]  |                               |
+[23:08:53]  |  Github:                      |
+[23:08:53]  |                               |
+[23:08:53]  |  github.com/nexquery          |
+[23:08:53]  |                               |
+[23:08:53]  |  Discord:                     |
+[23:08:53]  |                               |
+[23:08:53]  |  benburakya - Nexor#4730      |
+[23:08:53]  |                               |
+[23:08:53]  =================================
+[23:08:53] 
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: bscrashfix
+[23:08:53] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[23:08:53] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[23:08:53]   Loaded.
+[23:08:53]  Loading plugin: ColAndreas
+[23:08:53] *********************
+[23:08:53] ** Created By:     **
+[23:08:53] ** [uL]Chris42O    **
+[23:08:53] ** [uL]Slice       **
+[23:08:53] ** [uL]Pottus      **
+[23:08:53] *********************
+[23:08:53] No collision data found.
+[23:08:53] *********************
+[23:08:53]   ColAndreas Loaded
+[23:08:53]    v1.4.0
+[23:08:53] *********************
+[23:08:53]   Loaded.
+[23:08:53]  Loaded 12 plugins.
+
+[23:08:53] 
+[23:08:53] Ban list
+[23:08:53] --------
+[23:08:53]  Loaded: samp.ban
+[23:08:53] 
+[23:08:53] 
+[23:08:53] Filterscripts
+[23:08:53] ---------------
+[23:08:53]   Loading filterscript 'Buttons.amx'...
+[23:08:53]   Loading filterscript 'Mapping.amx'...
+[23:08:53]    Greenland Project Mapping
+[23:08:53]   Loaded 2 filterscripts.
+
+[23:08:53]  
+[23:08:53]  
+[23:08:53]  
+[23:08:53]  ======================================= 
+[23:08:53]  |                                     | 
+[23:08:53]  |        YSI version 4.00.0001        | 
+[23:08:53]  |        By Alex "Y_Less" Cole        | 
+[23:08:53]  |                                     | 
+[23:08:53]  ======================================= 
+[23:08:53]  
+[23:08:58] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:08:58] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:08:58] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[23:08:58] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[23:08:58]  
+[23:08:58] --------------------------------------
+[23:08:58]  Anticheat Nex-AC loaded!
+[23:08:58]  Anticheat version: 1.9.66
+[23:08:58]  Author: Nexius
+[23:08:58] --------------------------------------
+
+[23:08:58] MySQL connection is successful.
+[23:08:58] EnableTirePopping() function is removed.
+[23:08:58] Machine Berhasil Dimuat
+[23:08:58] [Objects]: 28040 Loaded.
+[23:08:58] Number of vehicle models: 8
+[23:08:59] [Server] Loaded Data Server...
+[23:08:59] [Server] 5023775 Server Money
+[23:08:59] [Doors]: 35 Loaded.
+[23:08:59] [Houses]: 36 Loaded.
+[23:08:59] [Business]: 10 Loaded.
+[23:08:59] [Lockers]: 8 Loaded.
+[23:08:59] [Gas Station]: 9 Loaded.
+[23:08:59] [ATM]: 5 Loaded.
+[23:08:59] [Gate]: 22 Loaded.
+[23:08:59] [Trees]: 13 Loaded.
+[23:08:59] [Ore]: 35 Loaded.
+[23:08:59] [SpeedCam]: 7 Loaded.
+[23:08:59] [Actor] Number of Actor loaded: 10.
+[23:08:59] [Database: Loaded] toll gate data (11 count)
+[23:08:59] [DEALER] Number of loaded : 1
+[23:08:59] [Garkot]: 9 Loaded.
+[23:08:59] [HUNT-DEERS] 12 Loaded.
+[23:08:59] *** [Database: Loaded] furnstore data (4 count).
+[23:08:59] *** [Database: Loaded] furnobject data (160 count).
+[23:08:59] *** [Database: Loaded] flat data loaded (2 count)
+[23:08:59] *** [Database: Loaded] flat room data loaded (1 count)
+[23:09:35] [connection] incoming connection: 127.0.0.1:62682 id: 0
+[23:09:35] [join] Drake has joined the server (0:127.0.0.1)
+[23:09:46] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[23:09:46] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[23:09:46] [nick] Drake nick changed to Morgan_Drake
+[23:09:46] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[23:09:46] [Vehicles] Loaded: Morgan_Drake(0)
+[23:09:59] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[23:10:07] [nick] Morgan_Drake nick changed to Drake
+[23:10:13] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:36:50] password = ""  (string)
+[23:36:50] 
+[23:36:50] Server Plugins
+[23:36:50] --------------
+[23:36:50]  Loading plugin: crashdetect
+[23:36:50]   CrashDetect plugin 4.19.4
+[23:36:50]   Loaded.
+[23:36:50]  Loading plugin: sscanf
+[23:36:50] 
+[23:36:50]  ===============================
+[23:36:50] 
+[23:36:50]       sscanf plugin loaded.     
+[23:36:50] 
+[23:36:50]          Version: 2.13.8
+[23:36:50] 
+[23:36:50]    (c) 2022 Alex "Y_Less" Cole  
+[23:36:50] 
+[23:36:50]  ===============================
+[23:36:50] 
+[23:36:50]   Loaded.
+[23:36:50]  Loading plugin: streamer
+[23:36:50] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[23:36:50]   Loaded.
+[23:36:50]  Loading plugin: pawncmd
+[23:36:50] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[23:36:50]   Loaded.
+[23:36:50]  Loading plugin: pawn-memory
+[23:36:50] ========================
+[23:36:50] = Memory access plugin =
+[23:36:51] =       Made by BigETI =
+[23:36:51] = Loaded!              =
+[23:36:51] ========================
+[23:36:51]   Loaded.
+[23:36:51]  Loading plugin: mysql
+[23:36:51]  >> plugin.mysql: R41-4 successfully loaded.
+[23:36:51]   Loaded.
+[23:36:51]  Loading plugin: gvar
+[23:36:51] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[23:36:51]   Loaded.
+[23:36:51]  Loading plugin: samp-compat
+[23:36:51]   -- samp-compat for 0.3.7-R2 initialized
+[23:36:51]   Loaded.
+[23:36:51]  Loading plugin: profiler
+[23:36:51]   Profiler plugin 2.15.3
+[23:36:51]   Loaded.
+[23:36:51]  Loading plugin: textdraw-streamer
+[23:36:51] 
+[23:36:51]  =================================
+[23:36:51]  |                               |
+[23:36:51]  |    textdraw-streamer v2.0.3   |
+[23:36:51]  |            Loaded             |
+[23:36:51]  |                               |
+[23:36:51]  |  Coding:                      |
+[23:36:51]  |                               |
+[23:36:51]  |  Burak (Nexor)                |
+[23:36:51]  |                               |
+[23:36:51]  |  Compiled:                    |
+[23:36:51]  |                               |
+[23:36:51]  |  29.09.2023, 16:49:07         |
+[23:36:51]  |                               |
+[23:36:51]  |  Github:                      |
+[23:36:51]  |                               |
+[23:36:51]  |  github.com/nexquery          |
+[23:36:51]  |                               |
+[23:36:51]  |  Discord:                     |
+[23:36:51]  |                               |
+[23:36:51]  |  benburakya - Nexor#4730      |
+[23:36:51]  |                               |
+[23:36:51]  =================================
+[23:36:51] 
+[23:36:51]   Loaded.
+[23:36:51]  Loading plugin: bscrashfix
+[23:36:51] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[23:36:51] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[23:36:51]   Loaded.
+[23:36:51]  Loading plugin: ColAndreas
+[23:36:51] *********************
+[23:36:51] ** Created By:     **
+[23:36:51] ** [uL]Chris42O    **
+[23:36:51] ** [uL]Slice       **
+[23:36:51] ** [uL]Pottus      **
+[23:36:51] *********************
+[23:36:51] No collision data found.
+[23:36:51] *********************
+[23:36:51]   ColAndreas Loaded
+[23:36:51]    v1.4.0
+[23:36:51] *********************
+[23:36:51]   Loaded.
+[23:36:51]  Loaded 12 plugins.
+
+[23:36:51] 
+[23:36:51] Ban list
+[23:36:51] --------
+[23:36:51]  Loaded: samp.ban
+[23:36:51] 
+[23:36:51] 
+[23:36:51] Filterscripts
+[23:36:51] ---------------
+[23:36:51]   Loading filterscript 'Buttons.amx'...
+[23:36:51]   Loading filterscript 'Mapping.amx'...
+[23:36:51]    Greenland Project Mapping
+[23:36:51]   Loaded 2 filterscripts.
+
+[23:36:51]  
+[23:36:51]  
+[23:36:51]  
+[23:36:51]  ======================================= 
+[23:36:51]  |                                     | 
+[23:36:51]  |        YSI version 4.00.0001        | 
+[23:36:51]  |        By Alex "Y_Less" Cole        | 
+[23:36:51]  |                                     | 
+[23:36:51]  ======================================= 
+[23:36:51]  
+[23:36:57] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:36:57] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:36:57] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[23:36:57] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[23:36:57]  
+[23:36:57] --------------------------------------
+[23:36:57]  Anticheat Nex-AC loaded!
+[23:36:57]  Anticheat version: 1.9.66
+[23:36:57]  Author: Nexius
+[23:36:57] --------------------------------------
+
+[23:36:57] MySQL connection is successful.
+[23:36:57] EnableTirePopping() function is removed.
+[23:36:57] Machine Berhasil Dimuat
+[23:36:57] [Objects]: 28040 Loaded.
+[23:36:57] Number of vehicle models: 8
+[23:36:57] [Server] Loaded Data Server...
+[23:36:57] [Server] 5023775 Server Money
+[23:36:57] [Doors]: 35 Loaded.
+[23:36:57] [Houses]: 36 Loaded.
+[23:36:57] [Business]: 10 Loaded.
+[23:36:57] [Lockers]: 8 Loaded.
+[23:36:57] [Gas Station]: 9 Loaded.
+[23:36:57] [ATM]: 5 Loaded.
+[23:36:57] [Gate]: 22 Loaded.
+[23:36:57] [Trees]: 13 Loaded.
+[23:36:57] [Ore]: 35 Loaded.
+[23:36:57] [SpeedCam]: 7 Loaded.
+[23:36:57] [Actor] Number of Actor loaded: 10.
+[23:36:57] [Database: Loaded] toll gate data (11 count)
+[23:36:57] [DEALER] Number of loaded : 1
+[23:36:57] [Garkot]: 9 Loaded.
+[23:36:57] [HUNT-DEERS] 12 Loaded.
+[23:36:57] *** [Database: Loaded] furnstore data (4 count).
+[23:36:58] *** [Database: Loaded] furnobject data (160 count).
+[23:36:58] *** [Database: Loaded] flat data loaded (2 count)
+[23:36:58] *** [Database: Loaded] flat room data loaded (1 count)
+[23:37:49] [connection] incoming connection: 127.0.0.1:57451 id: 0
+[23:37:49] [join] Drake has joined the server (0:127.0.0.1)
+[23:38:01] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[23:38:01] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[23:38:02] [nick] Drake nick changed to Morgan_Drake
+[23:38:02] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[23:38:02] [Vehicles] Loaded: Morgan_Drake(0)
+[23:38:10] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[23:38:16] [nick] Morgan_Drake nick changed to Drake
+[23:38:54] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[04:33:41] password = ""  (string)
+[04:33:41] 
+[04:33:41] Server Plugins
+[04:33:41] --------------
+[04:33:41]  Loading plugin: crashdetect
+[04:33:41]   CrashDetect plugin 4.19.4
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: sscanf
+[04:33:41] 
+[04:33:41]  ===============================
+[04:33:41] 
+[04:33:41]       sscanf plugin loaded.     
+[04:33:41] 
+[04:33:41]          Version: 2.13.8
+[04:33:41] 
+[04:33:41]    (c) 2022 Alex "Y_Less" Cole  
+[04:33:41] 
+[04:33:41]  ===============================
+[04:33:41] 
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: streamer
+[04:33:41] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: pawncmd
+[04:33:41] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: pawn-memory
+[04:33:41] ========================
+[04:33:41] = Memory access plugin =
+[04:33:41] =       Made by BigETI =
+[04:33:41] = Loaded!              =
+[04:33:41] ========================
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: mysql
+[04:33:41]  >> plugin.mysql: R41-4 successfully loaded.
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: gvar
+[04:33:41] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: samp-compat
+[04:33:41]   -- samp-compat for 0.3.7-R2 initialized
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: profiler
+[04:33:41]   Profiler plugin 2.15.3
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: textdraw-streamer
+[04:33:41] 
+[04:33:41]  =================================
+[04:33:41]  |                               |
+[04:33:41]  |    textdraw-streamer v2.0.3   |
+[04:33:41]  |            Loaded             |
+[04:33:41]  |                               |
+[04:33:41]  |  Coding:                      |
+[04:33:41]  |                               |
+[04:33:41]  |  Burak (Nexor)                |
+[04:33:41]  |                               |
+[04:33:41]  |  Compiled:                    |
+[04:33:41]  |                               |
+[04:33:41]  |  29.09.2023, 16:49:07         |
+[04:33:41]  |                               |
+[04:33:41]  |  Github:                      |
+[04:33:41]  |                               |
+[04:33:41]  |  github.com/nexquery          |
+[04:33:41]  |                               |
+[04:33:41]  |  Discord:                     |
+[04:33:41]  |                               |
+[04:33:41]  |  benburakya - Nexor#4730      |
+[04:33:41]  |                               |
+[04:33:41]  =================================
+[04:33:41] 
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: bscrashfix
+[04:33:41] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[04:33:41] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[04:33:41]   Loaded.
+[04:33:41]  Loading plugin: ColAndreas
+[04:33:41] *********************
+[04:33:41] ** Created By:     **
+[04:33:41] ** [uL]Chris42O    **
+[04:33:41] ** [uL]Slice       **
+[04:33:41] ** [uL]Pottus      **
+[04:33:41] *********************
+[04:33:41] No collision data found.
+[04:33:41] *********************
+[04:33:41]   ColAndreas Loaded
+[04:33:41]    v1.4.0
+[04:33:41] *********************
+[04:33:41]   Loaded.
+[04:33:41]  Loaded 12 plugins.
+
+[04:33:41] 
+[04:33:41] Ban list
+[04:33:41] --------
+[04:33:41]  Loaded: samp.ban
+[04:33:41] 
+[04:33:41] 
+[04:33:41] Filterscripts
+[04:33:41] ---------------
+[04:33:41]   Loading filterscript 'Buttons.amx'...
+[04:33:41]   Loading filterscript 'Mapping.amx'...
+[04:33:41]    Greenland Project Mapping
+[04:33:41]   Loaded 2 filterscripts.
+
+[04:33:41]  
+[04:33:41]  
+[04:33:41]  
+[04:33:41]  ======================================= 
+[04:33:41]  |                                     | 
+[04:33:41]  |        YSI version 4.00.0001        | 
+[04:33:41]  |        By Alex "Y_Less" Cole        | 
+[04:33:41]  |                                     | 
+[04:33:41]  ======================================= 
+[04:33:41]  
+[04:33:47] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:33:47] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:33:47] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[04:33:47] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[04:33:47]  
+[04:33:47] --------------------------------------
+[04:33:47]  Anticheat Nex-AC loaded!
+[04:33:47]  Anticheat version: 1.9.66
+[04:33:47]  Author: Nexius
+[04:33:47] --------------------------------------
+
+[04:33:53] MySQL connection is successful.
+[04:33:53] EnableTirePopping() function is removed.
+[04:33:54] Machine Berhasil Dimuat
+[04:33:54] [Objects]: 28040 Loaded.
+[04:33:54] Number of vehicle models: 8
+[04:33:57] [Server] Loaded Data Server...
+[04:33:57] [Server] 5023775 Server Money
+[04:33:57] [Doors]: 35 Loaded.
+[04:33:57] [Houses]: 36 Loaded.
+[04:33:57] [Business]: 10 Loaded.
+[04:33:57] [Lockers]: 8 Loaded.
+[04:33:57] [Gas Station]: 9 Loaded.
+[04:33:57] [ATM]: 5 Loaded.
+[04:33:57] [Gate]: 22 Loaded.
+[04:33:57] [Trees]: 13 Loaded.
+[04:33:57] [Ore]: 35 Loaded.
+[04:33:58] [SpeedCam]: 7 Loaded.
+[04:33:58] [Actor] Number of Actor loaded: 10.
+[04:33:58] [Database: Loaded] toll gate data (11 count)
+[04:33:58] [DEALER] Number of loaded : 1
+[04:33:58] [Garkot]: 9 Loaded.
+[04:33:58] [HUNT-DEERS] 12 Loaded.
+[04:33:58] *** [Database: Loaded] furnstore data (4 count).
+[04:33:59] *** [Database: Loaded] furnobject data (160 count).
+[04:33:59] *** [Database: Loaded] flat data loaded (2 count)
+[04:33:59] *** [Database: Loaded] flat room data loaded (1 count)
+[04:34:54] [connection] incoming connection: 127.0.0.1:61457 id: 0
+[04:34:54] [join] Drake has joined the server (0:127.0.0.1)
+[04:35:13] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[04:35:13] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[04:35:15] [nick] Drake nick changed to Morgan_Drake
+[04:35:15] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[04:35:15] [Vehicles] Loaded: Morgan_Drake(0)
+[04:35:24] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[04:35:36] [nick] Morgan_Drake nick changed to Drake
+[04:35:37] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[04:43:48] password = ""  (string)
+[04:43:48] 
+[04:43:48] Server Plugins
+[04:43:48] --------------
+[04:43:48]  Loading plugin: crashdetect
+[04:43:48]   CrashDetect plugin 4.19.4
+[04:43:48]   Loaded.
+[04:43:48]  Loading plugin: sscanf
+[04:43:48] 
+[04:43:48]  ===============================
+[04:43:48] 
+[04:43:48]       sscanf plugin loaded.     
+[04:43:48] 
+[04:43:48]          Version: 2.13.8
+[04:43:48] 
+[04:43:48]    (c) 2022 Alex "Y_Less" Cole  
+[04:43:48] 
+[04:43:48]  ===============================
+[04:43:48] 
+[04:43:48]   Loaded.
+[04:43:48]  Loading plugin: streamer
+[04:43:48] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[04:43:48]   Loaded.
+[04:43:48]  Loading plugin: pawncmd
+[04:43:48] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[04:43:48]   Loaded.
+[04:43:48]  Loading plugin: pawn-memory
+[04:43:48] ========================
+[04:43:48] = Memory access plugin =
+[04:43:48] =       Made by BigETI =
+[04:43:48] = Loaded!              =
+[04:43:48] ========================
+[04:43:48]   Loaded.
+[04:43:48]  Loading plugin: mysql
+[04:43:48]  >> plugin.mysql: R41-4 successfully loaded.
+[04:43:48]   Loaded.
+[04:43:48]  Loading plugin: gvar
+[04:43:48] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[04:43:48]   Loaded.
+[04:43:48]  Loading plugin: samp-compat
+[04:43:48]   -- samp-compat for 0.3.7-R2 initialized
+[04:43:48]   Loaded.
+[04:43:48]  Loading plugin: profiler
+[04:43:48]   Profiler plugin 2.15.3
+[04:43:48]   Loaded.
+[04:43:48]  Loading plugin: textdraw-streamer
+[04:43:48] 
+[04:43:48]  =================================
+[04:43:48]  |                               |
+[04:43:48]  |    textdraw-streamer v2.0.3   |
+[04:43:48]  |            Loaded             |
+[04:43:48]  |                               |
+[04:43:48]  |  Coding:                      |
+[04:43:48]  |                               |
+[04:43:48]  |  Burak (Nexor)                |
+[04:43:48]  |                               |
+[04:43:48]  |  Compiled:                    |
+[04:43:48]  |                               |
+[04:43:48]  |  29.09.2023, 16:49:07         |
+[04:43:48]  |                               |
+[04:43:48]  |  Github:                      |
+[04:43:48]  |                               |
+[04:43:49]  |  github.com/nexquery          |
+[04:43:49]  |                               |
+[04:43:49]  |  Discord:                     |
+[04:43:49]  |                               |
+[04:43:49]  |  benburakya - Nexor#4730      |
+[04:43:49]  |                               |
+[04:43:49]  =================================
+[04:43:49] 
+[04:43:49]   Loaded.
+[04:43:49]  Loading plugin: bscrashfix
+[04:43:49] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[04:43:49] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[04:43:49]   Loaded.
+[04:43:49]  Loading plugin: ColAndreas
+[04:43:49] *********************
+[04:43:49] ** Created By:     **
+[04:43:49] ** [uL]Chris42O    **
+[04:43:49] ** [uL]Slice       **
+[04:43:49] ** [uL]Pottus      **
+[04:43:49] *********************
+[04:43:49] No collision data found.
+[04:43:49] *********************
+[04:43:49]   ColAndreas Loaded
+[04:43:49]    v1.4.0
+[04:43:49] *********************
+[04:43:49]   Loaded.
+[04:43:49]  Loaded 12 plugins.
+
+[04:43:49] 
+[04:43:49] Ban list
+[04:43:49] --------
+[04:43:49]  Loaded: samp.ban
+[04:43:49] 
+[04:43:49] 
+[04:43:49] Filterscripts
+[04:43:49] ---------------
+[04:43:49]   Loading filterscript 'Buttons.amx'...
+[04:43:49]   Loading filterscript 'Mapping.amx'...
+[04:43:49]    Greenland Project Mapping
+[04:43:49]   Loaded 2 filterscripts.
+
+[04:43:49]  
+[04:43:49]  
+[04:43:49]  
+[04:43:49]  ======================================= 
+[04:43:49]  |                                     | 
+[04:43:49]  |        YSI version 4.00.0001        | 
+[04:43:49]  |        By Alex "Y_Less" Cole        | 
+[04:43:49]  |                                     | 
+[04:43:49]  ======================================= 
+[04:43:49]  
+[04:43:54] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:43:54] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:43:54] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[04:43:54] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[04:43:54]  
+[04:43:54] --------------------------------------
+[04:43:54]  Anticheat Nex-AC loaded!
+[04:43:54]  Anticheat version: 1.9.66
+[04:43:54]  Author: Nexius
+[04:43:54] --------------------------------------
+
+[04:43:54] MySQL connection is successful.
+[04:43:54] EnableTirePopping() function is removed.
+[04:43:54] Machine Berhasil Dimuat
+[04:43:54] [Objects]: 28040 Loaded.
+[04:43:54] Number of vehicle models: 8
+[04:43:54] [Server] Loaded Data Server...
+[04:43:54] [Server] 5023775 Server Money
+[04:43:54] [Doors]: 35 Loaded.
+[04:43:55] [Houses]: 36 Loaded.
+[04:43:55] [Business]: 10 Loaded.
+[04:43:55] [Lockers]: 8 Loaded.
+[04:43:55] [Gas Station]: 9 Loaded.
+[04:43:55] [ATM]: 5 Loaded.
+[04:43:55] [Gate]: 22 Loaded.
+[04:43:55] [Trees]: 13 Loaded.
+[04:43:55] [Ore]: 35 Loaded.
+[04:43:55] [SpeedCam]: 7 Loaded.
+[04:43:55] [Actor] Number of Actor loaded: 10.
+[04:43:55] [Database: Loaded] toll gate data (11 count)
+[04:43:55] [DEALER] Number of loaded : 1
+[04:43:55] [Garkot]: 9 Loaded.
+[04:43:55] [HUNT-DEERS] 12 Loaded.
+[04:43:55] *** [Database: Loaded] furnstore data (4 count).
+[04:43:55] *** [Database: Loaded] furnobject data (160 count).
+[04:43:55] *** [Database: Loaded] flat data loaded (2 count)
+[04:43:55] *** [Database: Loaded] flat room data loaded (1 count)
+[04:44:24] [connection] incoming connection: 127.0.0.1:58790 id: 0
+[04:44:24] [join] Drake has joined the server (0:127.0.0.1)
+[04:44:33] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[04:44:33] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[04:44:36] [nick] Drake nick changed to Morgan_Drake
+[04:44:36] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[04:44:36] [Vehicles] Loaded: Morgan_Drake(0)
+[04:44:49] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[04:45:07] [nick] Morgan_Drake nick changed to Drake
+[04:45:07] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[04:55:37] password = ""  (string)
+[04:55:37] 
+[04:55:37] Server Plugins
+[04:55:37] --------------
+[04:55:37]  Loading plugin: crashdetect
+[04:55:37]   CrashDetect plugin 4.19.4
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: sscanf
+[04:55:37] 
+[04:55:37]  ===============================
+[04:55:37] 
+[04:55:37]       sscanf plugin loaded.     
+[04:55:37] 
+[04:55:37]          Version: 2.13.8
+[04:55:37] 
+[04:55:37]    (c) 2022 Alex "Y_Less" Cole  
+[04:55:37] 
+[04:55:37]  ===============================
+[04:55:37] 
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: streamer
+[04:55:37] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: pawncmd
+[04:55:37] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: pawn-memory
+[04:55:37] ========================
+[04:55:37] = Memory access plugin =
+[04:55:37] =       Made by BigETI =
+[04:55:37] = Loaded!              =
+[04:55:37] ========================
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: mysql
+[04:55:37]  >> plugin.mysql: R41-4 successfully loaded.
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: gvar
+[04:55:37] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: samp-compat
+[04:55:37]   -- samp-compat for 0.3.7-R2 initialized
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: profiler
+[04:55:37]   Profiler plugin 2.15.3
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: textdraw-streamer
+[04:55:37] 
+[04:55:37]  =================================
+[04:55:37]  |                               |
+[04:55:37]  |    textdraw-streamer v2.0.3   |
+[04:55:37]  |            Loaded             |
+[04:55:37]  |                               |
+[04:55:37]  |  Coding:                      |
+[04:55:37]  |                               |
+[04:55:37]  |  Burak (Nexor)                |
+[04:55:37]  |                               |
+[04:55:37]  |  Compiled:                    |
+[04:55:37]  |                               |
+[04:55:37]  |  29.09.2023, 16:49:07         |
+[04:55:37]  |                               |
+[04:55:37]  |  Github:                      |
+[04:55:37]  |                               |
+[04:55:37]  |  github.com/nexquery          |
+[04:55:37]  |                               |
+[04:55:37]  |  Discord:                     |
+[04:55:37]  |                               |
+[04:55:37]  |  benburakya - Nexor#4730      |
+[04:55:37]  |                               |
+[04:55:37]  =================================
+[04:55:37] 
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: bscrashfix
+[04:55:37] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[04:55:37] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[04:55:37]   Loaded.
+[04:55:37]  Loading plugin: ColAndreas
+[04:55:37] *********************
+[04:55:37] ** Created By:     **
+[04:55:37] ** [uL]Chris42O    **
+[04:55:37] ** [uL]Slice       **
+[04:55:37] ** [uL]Pottus      **
+[04:55:37] *********************
+[04:55:37] No collision data found.
+[04:55:37] *********************
+[04:55:37]   ColAndreas Loaded
+[04:55:37]    v1.4.0
+[04:55:37] *********************
+[04:55:37]   Loaded.
+[04:55:37]  Loaded 12 plugins.
+
+[04:55:37] 
+[04:55:37] Ban list
+[04:55:37] --------
+[04:55:37]  Loaded: samp.ban
+[04:55:37] 
+[04:55:37] 
+[04:55:37] Filterscripts
+[04:55:37] ---------------
+[04:55:37]   Loading filterscript 'Buttons.amx'...
+[04:55:37]   Loading filterscript 'Mapping.amx'...
+[04:55:37]    Greenland Project Mapping
+[04:55:37]   Loaded 2 filterscripts.
+
+[04:55:37]  
+[04:55:37]  
+[04:55:37]  
+[04:55:37]  ======================================= 
+[04:55:37]  |                                     | 
+[04:55:37]  |        YSI version 4.00.0001        | 
+[04:55:37]  |        By Alex "Y_Less" Cole        | 
+[04:55:37]  |                                     | 
+[04:55:37]  ======================================= 
+[04:55:37]  
+[04:55:42] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:55:42] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:55:42] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[04:55:42] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[04:55:42]  
+[04:55:42] --------------------------------------
+[04:55:42]  Anticheat Nex-AC loaded!
+[04:55:42]  Anticheat version: 1.9.66
+[04:55:42]  Author: Nexius
+[04:55:42] --------------------------------------
+
+[04:55:42] MySQL connection is successful.
+[04:55:43] EnableTirePopping() function is removed.
+[04:55:43] Machine Berhasil Dimuat
+[04:55:43] [Objects]: 28040 Loaded.
+[04:55:43] Number of vehicle models: 8
+[04:55:43] [Server] Loaded Data Server...
+[04:55:43] [Server] 5023775 Server Money
+[04:55:43] [Doors]: 35 Loaded.
+[04:55:43] [Houses]: 36 Loaded.
+[04:55:43] [Business]: 10 Loaded.
+[04:55:43] [Lockers]: 8 Loaded.
+[04:55:43] [Gas Station]: 9 Loaded.
+[04:55:43] [ATM]: 5 Loaded.
+[04:55:43] [Gate]: 22 Loaded.
+[04:55:43] [Trees]: 13 Loaded.
+[04:55:43] [Ore]: 35 Loaded.
+[04:55:43] [SpeedCam]: 7 Loaded.
+[04:55:43] [Actor] Number of Actor loaded: 10.
+[04:55:43] [Database: Loaded] toll gate data (11 count)
+[04:55:43] [DEALER] Number of loaded : 1
+[04:55:43] [Garkot]: 9 Loaded.
+[04:55:43] [HUNT-DEERS] 12 Loaded.
+[04:55:43] *** [Database: Loaded] furnstore data (4 count).
+[04:55:43] *** [Database: Loaded] furnobject data (160 count).
+[04:55:43] *** [Database: Loaded] flat data loaded (2 count)
+[04:55:43] *** [Database: Loaded] flat room data loaded (1 count)
+[04:56:08] [connection] incoming connection: 127.0.0.1:57995 id: 0
+[04:56:08] [join] Drake has joined the server (0:127.0.0.1)
+[04:56:15] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[04:56:15] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[04:56:16] [nick] Drake nick changed to Morgan_Drake
+[04:56:16] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[04:56:16] [Vehicles] Loaded: Morgan_Drake(0)
+[04:56:24] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[04:56:39] [nick] Morgan_Drake nick changed to Drake
+[04:56:39] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[04:58:16] password = ""  (string)
+[04:58:16] 
+[04:58:16] Server Plugins
+[04:58:16] --------------
+[04:58:16]  Loading plugin: crashdetect
+[04:58:16]   CrashDetect plugin 4.19.4
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: sscanf
+[04:58:16] 
+[04:58:16]  ===============================
+[04:58:16] 
+[04:58:16]       sscanf plugin loaded.     
+[04:58:16] 
+[04:58:16]          Version: 2.13.8
+[04:58:16] 
+[04:58:16]    (c) 2022 Alex "Y_Less" Cole  
+[04:58:16] 
+[04:58:16]  ===============================
+[04:58:16] 
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: streamer
+[04:58:16] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: pawncmd
+[04:58:16] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: pawn-memory
+[04:58:16] ========================
+[04:58:16] = Memory access plugin =
+[04:58:16] =       Made by BigETI =
+[04:58:16] = Loaded!              =
+[04:58:16] ========================
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: mysql
+[04:58:16]  >> plugin.mysql: R41-4 successfully loaded.
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: gvar
+[04:58:16] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: samp-compat
+[04:58:16]   -- samp-compat for 0.3.7-R2 initialized
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: profiler
+[04:58:16]   Profiler plugin 2.15.3
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: textdraw-streamer
+[04:58:16] 
+[04:58:16]  =================================
+[04:58:16]  |                               |
+[04:58:16]  |    textdraw-streamer v2.0.3   |
+[04:58:16]  |            Loaded             |
+[04:58:16]  |                               |
+[04:58:16]  |  Coding:                      |
+[04:58:16]  |                               |
+[04:58:16]  |  Burak (Nexor)                |
+[04:58:16]  |                               |
+[04:58:16]  |  Compiled:                    |
+[04:58:16]  |                               |
+[04:58:16]  |  29.09.2023, 16:49:07         |
+[04:58:16]  |                               |
+[04:58:16]  |  Github:                      |
+[04:58:16]  |                               |
+[04:58:16]  |  github.com/nexquery          |
+[04:58:16]  |                               |
+[04:58:16]  |  Discord:                     |
+[04:58:16]  |                               |
+[04:58:16]  |  benburakya - Nexor#4730      |
+[04:58:16]  |                               |
+[04:58:16]  =================================
+[04:58:16] 
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: bscrashfix
+[04:58:16] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[04:58:16] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[04:58:16]   Loaded.
+[04:58:16]  Loading plugin: ColAndreas
+[04:58:16] *********************
+[04:58:16] ** Created By:     **
+[04:58:16] ** [uL]Chris42O    **
+[04:58:16] ** [uL]Slice       **
+[04:58:16] ** [uL]Pottus      **
+[04:58:16] *********************
+[04:58:16] No collision data found.
+[04:58:16] *********************
+[04:58:16]   ColAndreas Loaded
+[04:58:16]    v1.4.0
+[04:58:16] *********************
+[04:58:16]   Loaded.
+[04:58:16]  Loaded 12 plugins.
+
+[04:58:16] 
+[04:58:16] Ban list
+[04:58:16] --------
+[04:58:16]  Loaded: samp.ban
+[04:58:16] 
+[04:58:16] 
+[04:58:16] Filterscripts
+[04:58:16] ---------------
+[04:58:16]   Loading filterscript 'Buttons.amx'...
+[04:58:16]   Loading filterscript 'Mapping.amx'...
+[04:58:16]    Greenland Project Mapping
+[04:58:16]   Loaded 2 filterscripts.
+
+[04:58:16]  
+[04:58:16]  
+[04:58:16]  
+[04:58:16]  ======================================= 
+[04:58:16]  |                                     | 
+[04:58:16]  |        YSI version 4.00.0001        | 
+[04:58:16]  |        By Alex "Y_Less" Cole        | 
+[04:58:16]  |                                     | 
+[04:58:16]  ======================================= 
+[04:58:16]  
+[04:58:21] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:58:21] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:58:21] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[04:58:21] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[04:58:21]  
+[04:58:21] --------------------------------------
+[04:58:21]  Anticheat Nex-AC loaded!
+[04:58:21]  Anticheat version: 1.9.66
+[04:58:21]  Author: Nexius
+[04:58:21] --------------------------------------
+
+[04:58:21] MySQL connection is successful.
+[04:58:21] EnableTirePopping() function is removed.
+[04:58:21] Machine Berhasil Dimuat
+[04:58:21] [Objects]: 28040 Loaded.
+[04:58:21] Number of vehicle models: 8
+[04:58:21] [Server] Loaded Data Server...
+[04:58:21] [Server] 5023775 Server Money
+[04:58:21] [Doors]: 35 Loaded.
+[04:58:21] [Houses]: 36 Loaded.
+[04:58:21] [Business]: 10 Loaded.
+[04:58:21] [Lockers]: 8 Loaded.
+[04:58:21] [Gas Station]: 9 Loaded.
+[04:58:21] [ATM]: 5 Loaded.
+[04:58:21] [Gate]: 22 Loaded.
+[04:58:21] [Trees]: 13 Loaded.
+[04:58:21] [Ore]: 35 Loaded.
+[04:58:21] [SpeedCam]: 7 Loaded.
+[04:58:21] [Actor] Number of Actor loaded: 10.
+[04:58:21] [Database: Loaded] toll gate data (11 count)
+[04:58:21] [DEALER] Number of loaded : 1
+[04:58:21] [Garkot]: 9 Loaded.
+[04:58:22] [HUNT-DEERS] 12 Loaded.
+[04:58:22] *** [Database: Loaded] furnstore data (4 count).
+[04:58:22] *** [Database: Loaded] furnobject data (160 count).
+[04:58:22] *** [Database: Loaded] flat data loaded (2 count)
+[04:58:22] *** [Database: Loaded] flat room data loaded (1 count)
+[04:58:43] [connection] incoming connection: 127.0.0.1:57790 id: 0
+[04:58:43] [join] Drake has joined the server (0:127.0.0.1)
+[04:58:51] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[04:58:51] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[04:58:52] [nick] Drake nick changed to Morgan_Drake
+[04:58:52] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[04:58:52] [Vehicles] Loaded: Morgan_Drake(0)
+[04:59:00] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[04:59:09] [nick] Morgan_Drake nick changed to Drake
+[04:59:33] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[22:18:20] password = ""  (string)
+[22:18:20] 
+[22:18:20] Server Plugins
+[22:18:20] --------------
+[22:18:20]  Loading plugin: crashdetect
+[22:18:20]   CrashDetect plugin 4.19.4
+[22:18:20]   Loaded.
+[22:18:20]  Loading plugin: sscanf
+[22:18:20] 
+[22:18:20]  ===============================
+[22:18:20] 
+[22:18:20]       sscanf plugin loaded.     
+[22:18:20] 
+[22:18:20]          Version: 2.13.8
+[22:18:20] 
+[22:18:20]    (c) 2022 Alex "Y_Less" Cole  
+[22:18:20] 
+[22:18:20]  ===============================
+[22:18:20] 
+[22:18:20]   Loaded.
+[22:18:20]  Loading plugin: streamer
+[22:18:20] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[22:18:20]   Loaded.
+[22:18:20]  Loading plugin: pawncmd
+[22:18:20] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[22:18:20]   Loaded.
+[22:18:20]  Loading plugin: pawn-memory
+[22:18:20] ========================
+[22:18:20] = Memory access plugin =
+[22:18:20] =       Made by BigETI =
+[22:18:20] = Loaded!              =
+[22:18:20] ========================
+[22:18:20]   Loaded.
+[22:18:20]  Loading plugin: mysql
+[22:18:21]  >> plugin.mysql: R41-4 successfully loaded.
+[22:18:21]   Loaded.
+[22:18:21]  Loading plugin: gvar
+[22:18:21] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[22:18:21]   Loaded.
+[22:18:21]  Loading plugin: samp-compat
+[22:18:21]   -- samp-compat for 0.3.7-R2 initialized
+[22:18:21]   Loaded.
+[22:18:21]  Loading plugin: profiler
+[22:18:21]   Profiler plugin 2.15.3
+[22:18:21]   Loaded.
+[22:18:21]  Loading plugin: textdraw-streamer
+[22:18:21] 
+[22:18:21]  =================================
+[22:18:21]  |                               |
+[22:18:21]  |    textdraw-streamer v2.0.3   |
+[22:18:21]  |            Loaded             |
+[22:18:21]  |                               |
+[22:18:21]  |  Coding:                      |
+[22:18:21]  |                               |
+[22:18:21]  |  Burak (Nexor)                |
+[22:18:21]  |                               |
+[22:18:21]  |  Compiled:                    |
+[22:18:21]  |                               |
+[22:18:21]  |  29.09.2023, 16:49:07         |
+[22:18:21]  |                               |
+[22:18:21]  |  Github:                      |
+[22:18:21]  |                               |
+[22:18:21]  |  github.com/nexquery          |
+[22:18:21]  |                               |
+[22:18:21]  |  Discord:                     |
+[22:18:21]  |                               |
+[22:18:21]  |  benburakya - Nexor#4730      |
+[22:18:21]  |                               |
+[22:18:21]  =================================
+[22:18:21] 
+[22:18:21]   Loaded.
+[22:18:21]  Loading plugin: bscrashfix
+[22:18:21] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[22:18:21] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[22:18:21]   Loaded.
+[22:18:21]  Loading plugin: ColAndreas
+[22:18:21] *********************
+[22:18:21] ** Created By:     **
+[22:18:21] ** [uL]Chris42O    **
+[22:18:21] ** [uL]Slice       **
+[22:18:21] ** [uL]Pottus      **
+[22:18:21] *********************
+[22:18:21] No collision data found.
+[22:18:21] *********************
+[22:18:21]   ColAndreas Loaded
+[22:18:21]    v1.4.0
+[22:18:21] *********************
+[22:18:21]   Loaded.
+[22:18:21]  Loaded 12 plugins.
+
+[22:18:21] 
+[22:18:21] Ban list
+[22:18:21] --------
+[22:18:21]  Loaded: samp.ban
+[22:18:21] 
+[22:18:21] 
+[22:18:21] Filterscripts
+[22:18:21] ---------------
+[22:18:21]   Loading filterscript 'Buttons.amx'...
+[22:18:21]   Loading filterscript 'Mapping.amx'...
+[22:18:21]    Greenland Project Mapping
+[22:18:21]   Loaded 2 filterscripts.
+
+[22:18:21]  
+[22:18:21]  
+[22:18:21]  
+[22:18:21]  ======================================= 
+[22:18:21]  |                                     | 
+[22:18:21]  |        YSI version 4.00.0001        | 
+[22:18:21]  |        By Alex "Y_Less" Cole        | 
+[22:18:21]  |                                     | 
+[22:18:21]  ======================================= 
+[22:18:21]  
+[22:18:27] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[22:18:27] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[22:18:27] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[22:18:27] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[22:18:27]  
+[22:18:27] --------------------------------------
+[22:18:27]  Anticheat Nex-AC loaded!
+[22:18:27]  Anticheat version: 1.9.66
+[22:18:27]  Author: Nexius
+[22:18:27] --------------------------------------
+
+[22:18:29] MySQL connection is successful.
+[22:18:29] EnableTirePopping() function is removed.
+[22:18:29] Machine Berhasil Dimuat
+[22:18:29] [Objects]: 28040 Loaded.
+[22:18:29] Number of vehicle models: 8
+[22:18:43] [Server] Loaded Data Server...
+[22:18:43] [Server] 5023775 Server Money
+[22:18:43] [Doors]: 35 Loaded.
+[22:18:43] [Houses]: 36 Loaded.
+[22:18:43] [Business]: 10 Loaded.
+[22:18:43] [Lockers]: 8 Loaded.
+[22:18:43] [Gas Station]: 9 Loaded.
+[22:18:43] [ATM]: 5 Loaded.
+[22:18:43] [Gate]: 22 Loaded.
+[22:18:43] [Trees]: 13 Loaded.
+[22:18:43] [Ore]: 35 Loaded.
+[22:18:43] [SpeedCam]: 7 Loaded.
+[22:18:43] [Actor] Number of Actor loaded: 10.
+[22:18:43] [Database: Loaded] toll gate data (11 count)
+[22:18:43] [DEALER] Number of loaded : 1
+[22:18:43] [Garkot]: 9 Loaded.
+[22:18:43] [HUNT-DEERS] 12 Loaded.
+[22:18:43] *** [Database: Loaded] furnstore data (4 count).
+[22:18:43] *** [Database: Loaded] furnobject data (160 count).
+[22:18:43] *** [Database: Loaded] flat data loaded (2 count)
+[22:18:43] *** [Database: Loaded] flat room data loaded (1 count)
+[22:20:44] [connection] incoming connection: 127.0.0.1:51877 id: 0
+[22:20:45] [join] Drake has joined the server (0:127.0.0.1)
+[22:20:56] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[22:20:56] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[22:20:58] [nick] Drake nick changed to Morgan_Drake
+[22:20:58] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[22:20:58] [Vehicles] Loaded: Morgan_Drake(0)
+[22:21:16] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:21:27] [nick] Morgan_Drake nick changed to Drake
+[22:21:41] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 1
+[22:23:07] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:23:13] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:23:28] AdminCommandLog: logstr detected necessary, escaped from '14' to '14'
+[22:23:34] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: 0
+[22:25:05] [part] Drake has left the server (0:0)
+[22:25:47] [connection] incoming connection: 127.0.0.1:49697 id: 0
+[22:25:47] [join] Drake has joined the server (0:127.0.0.1)
+[22:25:59] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[22:26:02] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[22:26:02] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[22:26:02] [nick] Drake nick changed to Morgan_Drake
+[22:26:02] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[22:26:02] [Vehicles] Loaded: Morgan_Drake(0)
+[22:26:10] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:26:11] [death] Morgan_Drake died 54
+[22:26:21] [nick] Morgan_Drake nick changed to Drake
+[22:26:54] [nick] Drake nick changed to Morgan_Drake
+[22:26:57] [nick] Morgan_Drake nick changed to Drake
+[22:27:08] [part] Drake has left the server (0:1)
+[22:27:32] [connection] incoming connection: 127.0.0.1:64351 id: 0
+[22:27:33] [join] Drake has joined the server (0:127.0.0.1)
+[22:27:41] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[22:27:41] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[22:27:41] [nick] Drake nick changed to Morgan_Drake
+[22:27:41] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[22:27:41] [Vehicles] Loaded: Morgan_Drake(0)
+[22:27:49] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:27:51] [nick] Morgan_Drake nick changed to Drake
+[22:28:43] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[22:28:47] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 3
+[22:28:50] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[22:28:51] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 2
+[22:28:56] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[22:29:07] [OnDialogResponse]: Drake(0) has used dialog id: 77 Listitem: 0
+[22:29:12] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 2
+[22:29:22] [OnDialogResponse]: Drake(0) has used dialog id: 170 Listitem: 6
+[22:30:56] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 0
+[22:30:59] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 2
+[22:31:01] [OnDialogResponse]: Drake(0) has used dialog id: 170 Listitem: 7
+[22:32:24] [OnDialogResponse]: Drake(0) has used dialog id: 30 Listitem: 0
+[22:32:50] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 2
+[22:32:52] [OnDialogResponse]: Drake(0) has used dialog id: 170 Listitem: 6
+[22:33:54] [part] Drake has left the server (0:0)
+[22:34:24] [connection] incoming connection: 127.0.0.1:62260 id: 0
+[22:34:24] [join] Drake has joined the server (0:127.0.0.1)
+[22:34:34] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[22:34:34] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[22:34:34] [nick] Drake nick changed to Morgan_Drake
+[22:34:34] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[22:34:34] [Vehicles] Loaded: Morgan_Drake(0)
+[22:35:04] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[22:35:07] [OnDialogResponse]: Drake(0) has used dialog id: 328 Listitem: 0
+[22:35:28] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 2
+[22:35:32] [OnDialogResponse]: Drake(0) has used dialog id: 170 Listitem: 10
+[22:35:34] [OnDialogResponse]: Drake(0) has used dialog id: 166 Listitem: 0
+[22:35:39] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 1
+[22:35:41] [OnDialogResponse]: Drake(0) has used dialog id: 172 Listitem: 0
+[22:35:42] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 2
+[22:35:49] [OnDialogResponse]: Drake(0) has used dialog id: 170 Listitem: 13
+[22:35:51] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 3
+[22:36:18] [OnDialogResponse]: Drake(0) has used dialog id: 169 Listitem: 0
+[22:36:19] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 0
+[22:36:22] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 3
+[22:36:23] [OnDialogResponse]: Drake(0) has used dialog id: 169 Listitem: 3
+[22:36:35] [nick] Morgan_Drake nick changed to Drake
+[22:37:41] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: 0
+[22:37:45] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 2
+[22:37:51] [OnDialogResponse]: Drake(0) has used dialog id: 170 Listitem: 9
+[22:37:59] [OnDialogResponse]: Drake(0) has used dialog id: 165 Listitem: 0
+[22:38:00] [part] Drake has left the server (0:1)
+[23:04:08] [connection] incoming connection: 127.0.0.1:61193 id: 0
+[23:04:08] [join] Drake has joined the server (0:127.0.0.1)
+[23:04:17] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[23:04:17] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[23:04:19] [nick] Drake nick changed to Morgan_Drake
+[23:04:19] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[23:04:19] [Vehicles] Loaded: Morgan_Drake(0)
+[23:04:28] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[23:04:45] [nick] Morgan_Drake nick changed to Drake
+[23:08:38] [part] Drake has left the server (0:0)
+[23:10:41] [connection] incoming connection: 127.0.0.1:60056 id: 0
+[23:10:41] [join] Drake has joined the server (0:127.0.0.1)
+[23:10:49] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[23:10:49] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[23:10:49] [nick] Drake nick changed to Morgan_Drake
+[23:10:49] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[23:10:49] [Vehicles] Loaded: Morgan_Drake(0)
+[23:11:02] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[23:11:05] [nick] Morgan_Drake nick changed to Drake
+[23:13:51] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:48:23] password = ""  (string)
+[23:48:23] 
+[23:48:23] Server Plugins
+[23:48:23] --------------
+[23:48:23]  Loading plugin: crashdetect
+[23:48:23]   CrashDetect plugin 4.19.4
+[23:48:23]   Loaded.
+[23:48:23]  Loading plugin: sscanf
+[23:48:23] 
+[23:48:23]  ===============================
+[23:48:23] 
+[23:48:23]       sscanf plugin loaded.     
+[23:48:23] 
+[23:48:23]          Version: 2.13.8
+[23:48:23] 
+[23:48:23]    (c) 2022 Alex "Y_Less" Cole  
+[23:48:23] 
+[23:48:23]  ===============================
+[23:48:23] 
+[23:48:23]   Loaded.
+[23:48:23]  Loading plugin: streamer
+[23:48:23] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[23:48:23]   Loaded.
+[23:48:23]  Loading plugin: pawncmd
+[23:48:23] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[23:48:23]   Loaded.
+[23:48:23]  Loading plugin: pawn-memory
+[23:48:23] ========================
+[23:48:23] = Memory access plugin =
+[23:48:23] =       Made by BigETI =
+[23:48:23] = Loaded!              =
+[23:48:23] ========================
+[23:48:23]   Loaded.
+[23:48:23]  Loading plugin: mysql
+[23:48:23]  >> plugin.mysql: R41-4 successfully loaded.
+[23:48:23]   Loaded.
+[23:48:23]  Loading plugin: gvar
+[23:48:24] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[23:48:24]   Loaded.
+[23:48:24]  Loading plugin: samp-compat
+[23:48:24]   -- samp-compat for 0.3.7-R2 initialized
+[23:48:24]   Loaded.
+[23:48:24]  Loading plugin: profiler
+[23:48:24]   Profiler plugin 2.15.3
+[23:48:24]   Loaded.
+[23:48:24]  Loading plugin: textdraw-streamer
+[23:48:24] 
+[23:48:24]  =================================
+[23:48:24]  |                               |
+[23:48:24]  |    textdraw-streamer v2.0.3   |
+[23:48:24]  |            Loaded             |
+[23:48:24]  |                               |
+[23:48:24]  |  Coding:                      |
+[23:48:24]  |                               |
+[23:48:24]  |  Burak (Nexor)                |
+[23:48:24]  |                               |
+[23:48:24]  |  Compiled:                    |
+[23:48:24]  |                               |
+[23:48:24]  |  29.09.2023, 16:49:07         |
+[23:48:24]  |                               |
+[23:48:24]  |  Github:                      |
+[23:48:24]  |                               |
+[23:48:24]  |  github.com/nexquery          |
+[23:48:24]  |                               |
+[23:48:24]  |  Discord:                     |
+[23:48:24]  |                               |
+[23:48:24]  |  benburakya - Nexor#4730      |
+[23:48:24]  |                               |
+[23:48:24]  =================================
+[23:48:24] 
+[23:48:24]   Loaded.
+[23:48:24]  Loading plugin: bscrashfix
+[23:48:24] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[23:48:24] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[23:48:24]   Loaded.
+[23:48:24]  Loading plugin: ColAndreas
+[23:48:24] *********************
+[23:48:24] ** Created By:     **
+[23:48:24] ** [uL]Chris42O    **
+[23:48:24] ** [uL]Slice       **
+[23:48:24] ** [uL]Pottus      **
+[23:48:24] *********************
+[23:48:24] No collision data found.
+[23:48:24] *********************
+[23:48:24]   ColAndreas Loaded
+[23:48:24]    v1.4.0
+[23:48:24] *********************
+[23:48:24]   Loaded.
+[23:48:24]  Loaded 12 plugins.
+
+[23:48:24] 
+[23:48:24] Ban list
+[23:48:24] --------
+[23:48:24]  Loaded: samp.ban
+[23:48:24] 
+[23:48:24] 
+[23:48:24] Filterscripts
+[23:48:24] ---------------
+[23:48:24]   Loading filterscript 'Buttons.amx'...
+[23:48:24]   Loading filterscript 'Mapping.amx'...
+[23:48:24]    Greenland Project Mapping
+[23:48:24]   Loaded 2 filterscripts.
+
+[23:48:25]  
+[23:48:25]  
+[23:48:25]  
+[23:48:25]  ======================================= 
+[23:48:25]  |                                     | 
+[23:48:25]  |        YSI version 4.00.0001        | 
+[23:48:25]  |        By Alex "Y_Less" Cole        | 
+[23:48:25]  |                                     | 
+[23:48:25]  ======================================= 
+[23:48:25]  
+[23:48:30] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:48:30] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:48:30] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[23:48:30] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[23:48:31]  
+[23:48:31] --------------------------------------
+[23:48:31]  Anticheat Nex-AC loaded!
+[23:48:31]  Anticheat version: 1.9.66
+[23:48:31]  Author: Nexius
+[23:48:31] --------------------------------------
+
+[23:48:31] MySQL connection is successful.
+[23:48:31] EnableTirePopping() function is removed.
+[23:48:31] Machine Berhasil Dimuat
+[23:48:31] [Objects]: 28040 Loaded.
+[23:48:31] Number of vehicle models: 8
+[23:48:41] [Server] Loaded Data Server...
+[23:48:41] [Server] 5025275 Server Money
+[23:48:41] [Doors]: 35 Loaded.
+[23:48:41] [Houses]: 36 Loaded.
+[23:48:41] [Business]: 10 Loaded.
+[23:48:41] [Lockers]: 8 Loaded.
+[23:48:41] [Gas Station]: 9 Loaded.
+[23:48:41] [ATM]: 5 Loaded.
+[23:48:41] [Gate]: 22 Loaded.
+[23:48:41] [Trees]: 13 Loaded.
+[23:48:41] [Ore]: 35 Loaded.
+[23:48:41] [SpeedCam]: 7 Loaded.
+[23:48:41] [Actor] Number of Actor loaded: 10.
+[23:48:41] [Database: Loaded] toll gate data (11 count)
+[23:48:41] [DEALER] Number of loaded : 1
+[23:48:41] [Garkot]: 9 Loaded.
+[23:48:41] [HUNT-DEERS] 12 Loaded.
+[23:48:41] *** [Database: Loaded] furnstore data (4 count).
+[23:48:41] *** [Database: Loaded] furnobject data (160 count).
+[23:48:41] *** [Database: Loaded] flat data loaded (2 count)
+[23:48:41] *** [Database: Loaded] flat room data loaded (1 count)
+[23:50:32] [connection] incoming connection: 127.0.0.1:60032 id: 0
+[23:50:34] [join] Drake has joined the server (0:127.0.0.1)
+[23:50:49] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[23:50:49] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[23:50:50] [nick] Drake nick changed to Morgan_Drake
+[23:50:50] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[23:50:50] [Vehicles] Loaded: Morgan_Drake(0)
+[23:50:58] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[23:51:00] [nick] Morgan_Drake nick changed to Drake
+[23:51:00] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:54:28] password = ""  (string)
+[23:54:28] 
+[23:54:28] Server Plugins
+[23:54:28] --------------
+[23:54:28]  Loading plugin: crashdetect
+[23:54:28]   CrashDetect plugin 4.19.4
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: sscanf
+[23:54:28] 
+[23:54:28]  ===============================
+[23:54:28] 
+[23:54:28]       sscanf plugin loaded.     
+[23:54:28] 
+[23:54:28]          Version: 2.13.8
+[23:54:28] 
+[23:54:28]    (c) 2022 Alex "Y_Less" Cole  
+[23:54:28] 
+[23:54:28]  ===============================
+[23:54:28] 
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: streamer
+[23:54:28] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: pawncmd
+[23:54:28] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: pawn-memory
+[23:54:28] ========================
+[23:54:28] = Memory access plugin =
+[23:54:28] =       Made by BigETI =
+[23:54:28] = Loaded!              =
+[23:54:28] ========================
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: mysql
+[23:54:28]  >> plugin.mysql: R41-4 successfully loaded.
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: gvar
+[23:54:28] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: samp-compat
+[23:54:28]   -- samp-compat for 0.3.7-R2 initialized
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: profiler
+[23:54:28]   Profiler plugin 2.15.3
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: textdraw-streamer
+[23:54:28] 
+[23:54:28]  =================================
+[23:54:28]  |                               |
+[23:54:28]  |    textdraw-streamer v2.0.3   |
+[23:54:28]  |            Loaded             |
+[23:54:28]  |                               |
+[23:54:28]  |  Coding:                      |
+[23:54:28]  |                               |
+[23:54:28]  |  Burak (Nexor)                |
+[23:54:28]  |                               |
+[23:54:28]  |  Compiled:                    |
+[23:54:28]  |                               |
+[23:54:28]  |  29.09.2023, 16:49:07         |
+[23:54:28]  |                               |
+[23:54:28]  |  Github:                      |
+[23:54:28]  |                               |
+[23:54:28]  |  github.com/nexquery          |
+[23:54:28]  |                               |
+[23:54:28]  |  Discord:                     |
+[23:54:28]  |                               |
+[23:54:28]  |  benburakya - Nexor#4730      |
+[23:54:28]  |                               |
+[23:54:28]  =================================
+[23:54:28] 
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: bscrashfix
+[23:54:28] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[23:54:28] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[23:54:28]   Loaded.
+[23:54:28]  Loading plugin: ColAndreas
+[23:54:28] *********************
+[23:54:28] ** Created By:     **
+[23:54:28] ** [uL]Chris42O    **
+[23:54:28] ** [uL]Slice       **
+[23:54:28] ** [uL]Pottus      **
+[23:54:28] *********************
+[23:54:28] No collision data found.
+[23:54:28] *********************
+[23:54:28]   ColAndreas Loaded
+[23:54:28]    v1.4.0
+[23:54:28] *********************
+[23:54:28]   Loaded.
+[23:54:28]  Loaded 12 plugins.
+
+[23:54:28] 
+[23:54:28] Ban list
+[23:54:28] --------
+[23:54:28]  Loaded: samp.ban
+[23:54:28] 
+[23:54:28] 
+[23:54:28] Filterscripts
+[23:54:28] ---------------
+[23:54:28]   Loading filterscript 'Buttons.amx'...
+[23:54:28]   Loading filterscript 'Mapping.amx'...
+[23:54:28]    Greenland Project Mapping
+[23:54:28]   Loaded 2 filterscripts.
+
+[23:54:28]  
+[23:54:28]  
+[23:54:28]  
+[23:54:28]  ======================================= 
+[23:54:28]  |                                     | 
+[23:54:28]  |        YSI version 4.00.0001        | 
+[23:54:28]  |        By Alex "Y_Less" Cole        | 
+[23:54:28]  |                                     | 
+[23:54:28]  ======================================= 
+[23:54:28]  
+[23:54:33] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:54:33] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[23:54:33] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[23:54:33] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[23:54:33]  
+[23:54:33] --------------------------------------
+[23:54:33]  Anticheat Nex-AC loaded!
+[23:54:33]  Anticheat version: 1.9.66
+[23:54:33]  Author: Nexius
+[23:54:33] --------------------------------------
+
+[23:54:33] MySQL connection is successful.
+[23:54:33] EnableTirePopping() function is removed.
+[23:54:33] Machine Berhasil Dimuat
+[23:54:33] [Objects]: 28040 Loaded.
+[23:54:33] Number of vehicle models: 8
+[23:54:37] [Server] Loaded Data Server...
+[23:54:37] [Server] 5025275 Server Money
+[23:54:37] [Doors]: 35 Loaded.
+[23:54:37] [Houses]: 36 Loaded.
+[23:54:37] [Business]: 10 Loaded.
+[23:54:37] [Lockers]: 8 Loaded.
+[23:54:37] [Gas Station]: 9 Loaded.
+[23:54:37] [ATM]: 5 Loaded.
+[23:54:37] [Gate]: 22 Loaded.
+[23:54:37] [Trees]: 13 Loaded.
+[23:54:37] [Ore]: 35 Loaded.
+[23:54:37] [SpeedCam]: 7 Loaded.
+[23:54:37] [Actor] Number of Actor loaded: 10.
+[23:54:37] [Database: Loaded] toll gate data (11 count)
+[23:54:37] [DEALER] Number of loaded : 1
+[23:54:37] [Garkot]: 9 Loaded.
+[23:54:37] [HUNT-DEERS] 12 Loaded.
+[23:54:37] *** [Database: Loaded] furnstore data (4 count).
+[23:54:37] *** [Database: Loaded] furnobject data (160 count).
+[23:54:37] *** [Database: Loaded] flat data loaded (2 count)
+[23:54:37] *** [Database: Loaded] flat room data loaded (1 count)
+[23:55:23] [connection] incoming connection: 127.0.0.1:61289 id: 0
+[23:55:24] [join] Drake has joined the server (0:127.0.0.1)
+[23:55:34] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[23:55:34] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[23:55:35] [nick] Drake nick changed to Morgan_Drake
+[23:55:35] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[23:55:35] [Vehicles] Loaded: Morgan_Drake(0)
+[23:55:43] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[23:55:58] [nick] Morgan_Drake nick changed to Drake
+[23:57:02] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[00:00:11] password = ""  (string)
+[00:00:11] 
+[00:00:11] Server Plugins
+[00:00:11] --------------
+[00:00:11]  Loading plugin: crashdetect
+[00:00:11]   CrashDetect plugin 4.19.4
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: sscanf
+[00:00:11] 
+[00:00:11]  ===============================
+[00:00:11] 
+[00:00:11]       sscanf plugin loaded.     
+[00:00:11] 
+[00:00:11]          Version: 2.13.8
+[00:00:11] 
+[00:00:11]    (c) 2022 Alex "Y_Less" Cole  
+[00:00:11] 
+[00:00:11]  ===============================
+[00:00:11] 
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: streamer
+[00:00:11] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: pawncmd
+[00:00:11] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: pawn-memory
+[00:00:11] ========================
+[00:00:11] = Memory access plugin =
+[00:00:11] =       Made by BigETI =
+[00:00:11] = Loaded!              =
+[00:00:11] ========================
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: mysql
+[00:00:11]  >> plugin.mysql: R41-4 successfully loaded.
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: gvar
+[00:00:11] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: samp-compat
+[00:00:11]   -- samp-compat for 0.3.7-R2 initialized
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: profiler
+[00:00:11]   Profiler plugin 2.15.3
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: textdraw-streamer
+[00:00:11] 
+[00:00:11]  =================================
+[00:00:11]  |                               |
+[00:00:11]  |    textdraw-streamer v2.0.3   |
+[00:00:11]  |            Loaded             |
+[00:00:11]  |                               |
+[00:00:11]  |  Coding:                      |
+[00:00:11]  |                               |
+[00:00:11]  |  Burak (Nexor)                |
+[00:00:11]  |                               |
+[00:00:11]  |  Compiled:                    |
+[00:00:11]  |                               |
+[00:00:11]  |  29.09.2023, 16:49:07         |
+[00:00:11]  |                               |
+[00:00:11]  |  Github:                      |
+[00:00:11]  |                               |
+[00:00:11]  |  github.com/nexquery          |
+[00:00:11]  |                               |
+[00:00:11]  |  Discord:                     |
+[00:00:11]  |                               |
+[00:00:11]  |  benburakya - Nexor#4730      |
+[00:00:11]  |                               |
+[00:00:11]  =================================
+[00:00:11] 
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: bscrashfix
+[00:00:11] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[00:00:11] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[00:00:11]   Loaded.
+[00:00:11]  Loading plugin: ColAndreas
+[00:00:11] *********************
+[00:00:11] ** Created By:     **
+[00:00:11] ** [uL]Chris42O    **
+[00:00:11] ** [uL]Slice       **
+[00:00:11] ** [uL]Pottus      **
+[00:00:11] *********************
+[00:00:11] No collision data found.
+[00:00:11] *********************
+[00:00:11]   ColAndreas Loaded
+[00:00:11]    v1.4.0
+[00:00:11] *********************
+[00:00:11]   Loaded.
+[00:00:11]  Loaded 12 plugins.
+
+[00:00:11] 
+[00:00:11] Ban list
+[00:00:11] --------
+[00:00:11]  Loaded: samp.ban
+[00:00:11] 
+[00:00:11] 
+[00:00:11] Filterscripts
+[00:00:11] ---------------
+[00:00:11]   Loading filterscript 'Buttons.amx'...
+[00:00:11]   Loading filterscript 'Mapping.amx'...
+[00:00:11]    Greenland Project Mapping
+[00:00:11]   Loaded 2 filterscripts.
+
+[00:00:11]  
+[00:00:11]  
+[00:00:11]  
+[00:00:11]  ======================================= 
+[00:00:11]  |                                     | 
+[00:00:11]  |        YSI version 4.00.0001        | 
+[00:00:11]  |        By Alex "Y_Less" Cole        | 
+[00:00:11]  |                                     | 
+[00:00:11]  ======================================= 
+[00:00:11]  
+[00:00:17] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[00:00:17] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[00:00:17] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[00:00:17] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[00:00:17]  
+[00:00:17] --------------------------------------
+[00:00:17]  Anticheat Nex-AC loaded!
+[00:00:17]  Anticheat version: 1.9.66
+[00:00:17]  Author: Nexius
+[00:00:17] --------------------------------------
+
+[00:00:17] MySQL connection is successful.
+[00:00:17] EnableTirePopping() function is removed.
+[00:00:17] Machine Berhasil Dimuat
+[00:00:17] [Objects]: 28040 Loaded.
+[00:00:17] Number of vehicle models: 8
+[00:00:18] [Server] Loaded Data Server...
+[00:00:18] [Server] 5025275 Server Money
+[00:00:18] [Doors]: 35 Loaded.
+[00:00:18] [Houses]: 36 Loaded.
+[00:00:18] [Business]: 10 Loaded.
+[00:00:18] [Lockers]: 8 Loaded.
+[00:00:18] [Gas Station]: 9 Loaded.
+[00:00:18] [ATM]: 5 Loaded.
+[00:00:18] [Gate]: 22 Loaded.
+[00:00:18] [Trees]: 13 Loaded.
+[00:00:18] [Ore]: 35 Loaded.
+[00:00:18] [SpeedCam]: 7 Loaded.
+[00:00:18] [Actor] Number of Actor loaded: 10.
+[00:00:18] [Database: Loaded] toll gate data (11 count)
+[00:00:18] [DEALER] Number of loaded : 1
+[00:00:18] [Garkot]: 9 Loaded.
+[00:00:18] [HUNT-DEERS] 12 Loaded.
+[00:00:18] *** [Database: Loaded] furnstore data (4 count).
+[00:00:18] *** [Database: Loaded] furnobject data (160 count).
+[00:00:18] *** [Database: Loaded] flat data loaded (2 count)
+[00:00:18] *** [Database: Loaded] flat room data loaded (1 count)
+[00:00:49] [connection] incoming connection: 127.0.0.1:58096 id: 0
+[00:00:49] [join] Drake has joined the server (0:127.0.0.1)
+[00:00:55] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[00:00:55] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[00:00:56] [nick] Drake nick changed to Morgan_Drake
+[00:00:56] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[00:00:56] [Vehicles] Loaded: Morgan_Drake(0)
+[00:01:06] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[00:01:12] [nick] Morgan_Drake nick changed to Drake
+[00:01:22] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[00:14:48] password = ""  (string)
+[00:14:48] 
+[00:14:48] Server Plugins
+[00:14:48] --------------
+[00:14:48]  Loading plugin: crashdetect
+[00:14:48]   CrashDetect plugin 4.19.4
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: sscanf
+[00:14:48] 
+[00:14:48]  ===============================
+[00:14:48] 
+[00:14:48]       sscanf plugin loaded.     
+[00:14:48] 
+[00:14:48]          Version: 2.13.8
+[00:14:48] 
+[00:14:48]    (c) 2022 Alex "Y_Less" Cole  
+[00:14:48] 
+[00:14:48]  ===============================
+[00:14:48] 
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: streamer
+[00:14:48] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: pawncmd
+[00:14:48] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: pawn-memory
+[00:14:48] ========================
+[00:14:48] = Memory access plugin =
+[00:14:48] =       Made by BigETI =
+[00:14:48] = Loaded!              =
+[00:14:48] ========================
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: mysql
+[00:14:48]  >> plugin.mysql: R41-4 successfully loaded.
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: gvar
+[00:14:48] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: samp-compat
+[00:14:48]   -- samp-compat for 0.3.7-R2 initialized
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: profiler
+[00:14:48]   Profiler plugin 2.15.3
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: textdraw-streamer
+[00:14:48] 
+[00:14:48]  =================================
+[00:14:48]  |                               |
+[00:14:48]  |    textdraw-streamer v2.0.3   |
+[00:14:48]  |            Loaded             |
+[00:14:48]  |                               |
+[00:14:48]  |  Coding:                      |
+[00:14:48]  |                               |
+[00:14:48]  |  Burak (Nexor)                |
+[00:14:48]  |                               |
+[00:14:48]  |  Compiled:                    |
+[00:14:48]  |                               |
+[00:14:48]  |  29.09.2023, 16:49:07         |
+[00:14:48]  |                               |
+[00:14:48]  |  Github:                      |
+[00:14:48]  |                               |
+[00:14:48]  |  github.com/nexquery          |
+[00:14:48]  |                               |
+[00:14:48]  |  Discord:                     |
+[00:14:48]  |                               |
+[00:14:48]  |  benburakya - Nexor#4730      |
+[00:14:48]  |                               |
+[00:14:48]  =================================
+[00:14:48] 
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: bscrashfix
+[00:14:48] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[00:14:48] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[00:14:48]   Loaded.
+[00:14:48]  Loading plugin: ColAndreas
+[00:14:48] *********************
+[00:14:48] ** Created By:     **
+[00:14:48] ** [uL]Chris42O    **
+[00:14:48] ** [uL]Slice       **
+[00:14:48] ** [uL]Pottus      **
+[00:14:48] *********************
+[00:14:48] No collision data found.
+[00:14:48] *********************
+[00:14:48]   ColAndreas Loaded
+[00:14:48]    v1.4.0
+[00:14:48] *********************
+[00:14:48]   Loaded.
+[00:14:48]  Loaded 12 plugins.
+
+[00:14:48] 
+[00:14:48] Ban list
+[00:14:48] --------
+[00:14:48]  Loaded: samp.ban
+[00:14:48] 
+[00:14:48] 
+[00:14:48] Filterscripts
+[00:14:48] ---------------
+[00:14:48]   Loading filterscript 'Buttons.amx'...
+[00:14:48]   Loading filterscript 'Mapping.amx'...
+[00:14:48]    Greenland Project Mapping
+[00:14:48]   Loaded 2 filterscripts.
+
+[00:14:48]  
+[00:14:48]  
+[00:14:48]  
+[00:14:48]  ======================================= 
+[00:14:48]  |                                     | 
+[00:14:48]  |        YSI version 4.00.0001        | 
+[00:14:48]  |        By Alex "Y_Less" Cole        | 
+[00:14:48]  |                                     | 
+[00:14:48]  ======================================= 
+[00:14:48]  
+[00:14:53] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[00:14:53] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[00:14:53] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[00:14:53] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[00:14:53]  
+[00:14:53] --------------------------------------
+[00:14:53]  Anticheat Nex-AC loaded!
+[00:14:53]  Anticheat version: 1.9.66
+[00:14:53]  Author: Nexius
+[00:14:53] --------------------------------------
+
+[00:14:54] MySQL connection is successful.
+[00:14:54] EnableTirePopping() function is removed.
+[00:14:54] Machine Berhasil Dimuat
+[00:14:54] [Objects]: 28040 Loaded.
+[00:14:54] Number of vehicle models: 8
+[00:14:54] [Server] Loaded Data Server...
+[00:14:54] [Server] 5025275 Server Money
+[00:14:54] [Doors]: 35 Loaded.
+[00:14:55] [Houses]: 36 Loaded.
+[00:14:55] [Business]: 10 Loaded.
+[00:14:55] [Lockers]: 8 Loaded.
+[00:14:55] [Gas Station]: 9 Loaded.
+[00:14:55] [ATM]: 5 Loaded.
+[00:14:55] [Gate]: 22 Loaded.
+[00:14:55] [Trees]: 13 Loaded.
+[00:14:55] [Ore]: 35 Loaded.
+[00:14:55] [SpeedCam]: 7 Loaded.
+[00:14:55] [Actor] Number of Actor loaded: 10.
+[00:14:55] [Database: Loaded] toll gate data (11 count)
+[00:14:55] [DEALER] Number of loaded : 1
+[00:14:55] [Garkot]: 9 Loaded.
+[00:14:55] [HUNT-DEERS] 12 Loaded.
+[00:14:55] *** [Database: Loaded] furnstore data (4 count).
+[00:14:55] *** [Database: Loaded] furnobject data (160 count).
+[00:14:55] *** [Database: Loaded] flat data loaded (2 count)
+[00:14:55] *** [Database: Loaded] flat room data loaded (1 count)
+[00:16:21] [connection] incoming connection: 127.0.0.1:57483 id: 0
+[00:16:22] [join] Drake has joined the server (0:127.0.0.1)
+[00:16:30] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[00:16:30] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[00:16:31] [nick] Drake nick changed to Morgan_Drake
+[00:16:31] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[00:16:31] [Vehicles] Loaded: Morgan_Drake(0)
+[00:16:39] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[00:16:43] [nick] Morgan_Drake nick changed to Drake
+[00:17:01] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 2
+[00:17:05] [OnDialogResponse]: Drake(0) has used dialog id: 170 Listitem: 6
+[00:17:21] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 2
+[00:17:29] [OnDialogResponse]: Drake(0) has used dialog id: 170 Listitem: 6
+[00:17:31] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 0
+[00:18:12] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[03:05:46] password = ""  (string)
+[03:05:46] 
+[03:05:46] Server Plugins
+[03:05:46] --------------
+[03:05:46]  Loading plugin: crashdetect
+[03:05:46]   CrashDetect plugin 4.19.4
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: sscanf
+[03:05:46] 
+[03:05:46]  ===============================
+[03:05:46] 
+[03:05:46]       sscanf plugin loaded.     
+[03:05:46] 
+[03:05:46]          Version: 2.13.8
+[03:05:46] 
+[03:05:46]    (c) 2022 Alex "Y_Less" Cole  
+[03:05:46] 
+[03:05:46]  ===============================
+[03:05:46] 
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: streamer
+[03:05:46] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: pawncmd
+[03:05:46] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: pawn-memory
+[03:05:46] ========================
+[03:05:46] = Memory access plugin =
+[03:05:46] =       Made by BigETI =
+[03:05:46] = Loaded!              =
+[03:05:46] ========================
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: mysql
+[03:05:46]  >> plugin.mysql: R41-4 successfully loaded.
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: gvar
+[03:05:46] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: samp-compat
+[03:05:46]   -- samp-compat for 0.3.7-R2 initialized
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: profiler
+[03:05:46]   Profiler plugin 2.15.3
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: textdraw-streamer
+[03:05:46] 
+[03:05:46]  =================================
+[03:05:46]  |                               |
+[03:05:46]  |    textdraw-streamer v2.0.3   |
+[03:05:46]  |            Loaded             |
+[03:05:46]  |                               |
+[03:05:46]  |  Coding:                      |
+[03:05:46]  |                               |
+[03:05:46]  |  Burak (Nexor)                |
+[03:05:46]  |                               |
+[03:05:46]  |  Compiled:                    |
+[03:05:46]  |                               |
+[03:05:46]  |  29.09.2023, 16:49:07         |
+[03:05:46]  |                               |
+[03:05:46]  |  Github:                      |
+[03:05:46]  |                               |
+[03:05:46]  |  github.com/nexquery          |
+[03:05:46]  |                               |
+[03:05:46]  |  Discord:                     |
+[03:05:46]  |                               |
+[03:05:46]  |  benburakya - Nexor#4730      |
+[03:05:46]  |                               |
+[03:05:46]  =================================
+[03:05:46] 
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: bscrashfix
+[03:05:46] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[03:05:46] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[03:05:46]   Loaded.
+[03:05:46]  Loading plugin: ColAndreas
+[03:05:46] *********************
+[03:05:46] ** Created By:     **
+[03:05:46] ** [uL]Chris42O    **
+[03:05:46] ** [uL]Slice       **
+[03:05:46] ** [uL]Pottus      **
+[03:05:46] *********************
+[03:05:46] No collision data found.
+[03:05:46] *********************
+[03:05:46]   ColAndreas Loaded
+[03:05:46]    v1.4.0
+[03:05:46] *********************
+[03:05:46]   Loaded.
+[03:05:46]  Loaded 12 plugins.
+
+[03:05:46] 
+[03:05:46] Ban list
+[03:05:46] --------
+[03:05:46]  Loaded: samp.ban
+[03:05:46] 
+[03:05:46] 
+[03:05:46] Filterscripts
+[03:05:46] ---------------
+[03:05:46]   Loading filterscript 'Buttons.amx'...
+[03:05:46]   Loading filterscript 'Mapping.amx'...
+[03:05:46]    Greenland Project Mapping
+[03:05:46]   Loaded 2 filterscripts.
+
+[03:05:46]  
+[03:05:46]  
+[03:05:46]  
+[03:05:46]  ======================================= 
+[03:05:46]  |                                     | 
+[03:05:46]  |        YSI version 4.00.0001        | 
+[03:05:46]  |        By Alex "Y_Less" Cole        | 
+[03:05:46]  |                                     | 
+[03:05:46]  ======================================= 
+[03:05:46]  
+[03:05:52] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:05:52] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:05:52] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[03:05:52] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[03:05:52]  
+[03:05:52] --------------------------------------
+[03:05:52]  Anticheat Nex-AC loaded!
+[03:05:52]  Anticheat version: 1.9.66
+[03:05:52]  Author: Nexius
+[03:05:52] --------------------------------------
+
+[03:06:08] MySQL connection failed. Server is shutting down.
+[03:06:08] Number of vehicle models: 2
+[03:06:08] --- Server Shutting Down.
+[03:06:08] [ADM] Info: Unload 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[03:06:08] [ADM] Info: Unload EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[03:06:08] [Gas Station]: 0 Saved.
+[03:06:08] [Farmer Plants]: 0 Saved.
+[03:06:08]  
+[03:06:08] --------------------------------------
+[03:06:08]  Statistics anticheat Nex-AC
+[03:06:08]  Detected and prevented:
+[03:06:08]   0 cheating attempts
+[03:06:08]   0 hacking attempts
+[03:06:08]   0 crashing attempts
+[03:06:08]   0 flooding attempts
+[03:06:08]   0 attacks
+[03:06:08]  Total detected and punished 0 cheaters
+[03:06:08] --------------------------------------
+
+[03:06:08] 
+[03:06:08]  ===============================
+[03:06:08] 
+[03:06:08]      sscanf plugin unloaded.    
+[03:06:08] 
+[03:06:08]  ===============================
+[03:06:08] 
+[03:06:08] 
+
+*** Streamer Plugin v2.9.5 by Incognito unloaded ***
+
+[03:06:09] [Pawn.CMD] plugin v3.3.2 by urShadow unloaded
+[03:06:09] ========================
+[03:06:09] = Memory access plugin =
+[03:06:09] =       Made by BigETI =
+[03:06:09] = Unloaded!            =
+[03:06:09] ========================
+[03:06:09] plugin.mysql: Unloading plugin...
+[03:06:09] plugin.mysql: Plugin unloaded.
+[03:06:09] 
+
+*** GVar Plugin v1.3 by Incognito unloaded ***
+
+[03:06:09] 
+[03:06:09]  =================================
+[03:06:09]  |                               |
+[03:06:09]  |    textdraw-streamer v2.0.3   |
+[03:06:09]  |           Unloaded            |
+[03:06:09]  |                               |
+[03:06:09]  |  Coding:                      |
+[03:06:09]  |                               |
+[03:06:09]  |  Burak (Nexor)                |
+[03:06:09]  |                               |
+[03:06:09]  |  Compiled:                    |
+[03:06:09]  |                               |
+[03:06:09]  |  29.09.2023, 16:49:07         |
+[03:06:09]  |                               |
+[03:06:09]  |  Github:                      |
+[03:06:09]  |                               |
+[03:06:09]  |  github.com/nexquery          |
+[03:06:09]  |                               |
+[03:06:09]  |  Discord:                     |
+[03:06:09]  |                               |
+[03:06:09]  |  benburakya - Nexor#4730      |
+[03:06:09]  |                               |
+[03:06:09]  =================================
+[03:06:09] 
+[03:06:09] *********************
+[03:06:09] *ColAndreas Unloaded*
+[03:06:09] *********************
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[03:06:22] password = ""  (string)
+[03:06:22] 
+[03:06:22] Server Plugins
+[03:06:22] --------------
+[03:06:22]  Loading plugin: crashdetect
+[03:06:22]   CrashDetect plugin 4.19.4
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: sscanf
+[03:06:22] 
+[03:06:22]  ===============================
+[03:06:22] 
+[03:06:22]       sscanf plugin loaded.     
+[03:06:22] 
+[03:06:22]          Version: 2.13.8
+[03:06:22] 
+[03:06:22]    (c) 2022 Alex "Y_Less" Cole  
+[03:06:22] 
+[03:06:22]  ===============================
+[03:06:22] 
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: streamer
+[03:06:22] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: pawncmd
+[03:06:22] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: pawn-memory
+[03:06:22] ========================
+[03:06:22] = Memory access plugin =
+[03:06:22] =       Made by BigETI =
+[03:06:22] = Loaded!              =
+[03:06:22] ========================
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: mysql
+[03:06:22]  >> plugin.mysql: R41-4 successfully loaded.
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: gvar
+[03:06:22] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: samp-compat
+[03:06:22]   -- samp-compat for 0.3.7-R2 initialized
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: profiler
+[03:06:22]   Profiler plugin 2.15.3
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: textdraw-streamer
+[03:06:22] 
+[03:06:22]  =================================
+[03:06:22]  |                               |
+[03:06:22]  |    textdraw-streamer v2.0.3   |
+[03:06:22]  |            Loaded             |
+[03:06:22]  |                               |
+[03:06:22]  |  Coding:                      |
+[03:06:22]  |                               |
+[03:06:22]  |  Burak (Nexor)                |
+[03:06:22]  |                               |
+[03:06:22]  |  Compiled:                    |
+[03:06:22]  |                               |
+[03:06:22]  |  29.09.2023, 16:49:07         |
+[03:06:22]  |                               |
+[03:06:22]  |  Github:                      |
+[03:06:22]  |                               |
+[03:06:22]  |  github.com/nexquery          |
+[03:06:22]  |                               |
+[03:06:22]  |  Discord:                     |
+[03:06:22]  |                               |
+[03:06:22]  |  benburakya - Nexor#4730      |
+[03:06:22]  |                               |
+[03:06:22]  =================================
+[03:06:22] 
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: bscrashfix
+[03:06:22] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[03:06:22] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[03:06:22]   Loaded.
+[03:06:22]  Loading plugin: ColAndreas
+[03:06:22] *********************
+[03:06:22] ** Created By:     **
+[03:06:22] ** [uL]Chris42O    **
+[03:06:22] ** [uL]Slice       **
+[03:06:22] ** [uL]Pottus      **
+[03:06:22] *********************
+[03:06:22] No collision data found.
+[03:06:22] *********************
+[03:06:22]   ColAndreas Loaded
+[03:06:22]    v1.4.0
+[03:06:22] *********************
+[03:06:22]   Loaded.
+[03:06:22]  Loaded 12 plugins.
+
+[03:06:22] 
+[03:06:22] Ban list
+[03:06:22] --------
+[03:06:22]  Loaded: samp.ban
+[03:06:22] 
+[03:06:22] 
+[03:06:22] Filterscripts
+[03:06:22] ---------------
+[03:06:22]   Loading filterscript 'Buttons.amx'...
+[03:06:22]   Loading filterscript 'Mapping.amx'...
+[03:06:22]    Greenland Project Mapping
+[03:06:22]   Loaded 2 filterscripts.
+
+[03:06:22]  
+[03:06:22]  
+[03:06:22]  
+[03:06:22]  ======================================= 
+[03:06:22]  |                                     | 
+[03:06:22]  |        YSI version 4.00.0001        | 
+[03:06:22]  |        By Alex "Y_Less" Cole        | 
+[03:06:22]  |                                     | 
+[03:06:22]  ======================================= 
+[03:06:22]  
+[03:06:27] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:06:27] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:06:27] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[03:06:27] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[03:06:27]  
+[03:06:27] --------------------------------------
+[03:06:27]  Anticheat Nex-AC loaded!
+[03:06:27]  Anticheat version: 1.9.66
+[03:06:27]  Author: Nexius
+[03:06:27] --------------------------------------
+
+[03:06:27] MySQL connection is successful.
+[03:06:27] EnableTirePopping() function is removed.
+[03:06:27] Machine Berhasil Dimuat
+[03:06:27] [Objects]: 28040 Loaded.
+[03:06:27] Number of vehicle models: 8
+[03:06:32] [Server] Loaded Data Server...
+[03:06:32] [Server] 5025275 Server Money
+[03:06:32] [Doors]: 35 Loaded.
+[03:06:32] [Houses]: 36 Loaded.
+[03:06:32] [Business]: 10 Loaded.
+[03:06:32] [Lockers]: 8 Loaded.
+[03:06:32] [Gas Station]: 9 Loaded.
+[03:06:32] [ATM]: 5 Loaded.
+[03:06:32] [Gate]: 22 Loaded.
+[03:06:32] [Trees]: 13 Loaded.
+[03:06:32] [Ore]: 35 Loaded.
+[03:06:32] [SpeedCam]: 7 Loaded.
+[03:06:32] [Actor] Number of Actor loaded: 10.
+[03:06:32] [Database: Loaded] toll gate data (11 count)
+[03:06:32] [DEALER] Number of loaded : 1
+[03:06:32] [Garkot]: 9 Loaded.
+[03:06:32] [HUNT-DEERS] 12 Loaded.
+[03:06:32] *** [Database: Loaded] furnstore data (4 count).
+[03:06:32] *** [Database: Loaded] furnobject data (160 count).
+[03:06:32] *** [Database: Loaded] flat data loaded (2 count)
+[03:06:32] *** [Database: Loaded] flat room data loaded (1 count)
+[03:08:57] [connection] incoming connection: 127.0.0.1:53160 id: 0
+[03:08:58] [join] Drake has joined the server (0:127.0.0.1)
+[03:09:10] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[03:09:10] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[03:09:14] [nick] Drake nick changed to Morgan_Drake
+[03:09:14] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[03:09:14] [Vehicles] Loaded: Morgan_Drake(0)
+[03:09:25] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[03:09:57] [nick] Morgan_Drake nick changed to Drake
+[03:09:57] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[03:11:55] password = ""  (string)
+[03:11:55] 
+[03:11:55] Server Plugins
+[03:11:55] --------------
+[03:11:55]  Loading plugin: crashdetect
+[03:11:55]   CrashDetect plugin 4.19.4
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: sscanf
+[03:11:55] 
+[03:11:55]  ===============================
+[03:11:55] 
+[03:11:55]       sscanf plugin loaded.     
+[03:11:55] 
+[03:11:55]          Version: 2.13.8
+[03:11:55] 
+[03:11:55]    (c) 2022 Alex "Y_Less" Cole  
+[03:11:55] 
+[03:11:55]  ===============================
+[03:11:55] 
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: streamer
+[03:11:55] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: pawncmd
+[03:11:55] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: pawn-memory
+[03:11:55] ========================
+[03:11:55] = Memory access plugin =
+[03:11:55] =       Made by BigETI =
+[03:11:55] = Loaded!              =
+[03:11:55] ========================
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: mysql
+[03:11:55]  >> plugin.mysql: R41-4 successfully loaded.
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: gvar
+[03:11:55] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: samp-compat
+[03:11:55]   -- samp-compat for 0.3.7-R2 initialized
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: profiler
+[03:11:55]   Profiler plugin 2.15.3
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: textdraw-streamer
+[03:11:55] 
+[03:11:55]  =================================
+[03:11:55]  |                               |
+[03:11:55]  |    textdraw-streamer v2.0.3   |
+[03:11:55]  |            Loaded             |
+[03:11:55]  |                               |
+[03:11:55]  |  Coding:                      |
+[03:11:55]  |                               |
+[03:11:55]  |  Burak (Nexor)                |
+[03:11:55]  |                               |
+[03:11:55]  |  Compiled:                    |
+[03:11:55]  |                               |
+[03:11:55]  |  29.09.2023, 16:49:07         |
+[03:11:55]  |                               |
+[03:11:55]  |  Github:                      |
+[03:11:55]  |                               |
+[03:11:55]  |  github.com/nexquery          |
+[03:11:55]  |                               |
+[03:11:55]  |  Discord:                     |
+[03:11:55]  |                               |
+[03:11:55]  |  benburakya - Nexor#4730      |
+[03:11:55]  |                               |
+[03:11:55]  =================================
+[03:11:55] 
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: bscrashfix
+[03:11:55] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[03:11:55] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[03:11:55]   Loaded.
+[03:11:55]  Loading plugin: ColAndreas
+[03:11:55] *********************
+[03:11:55] ** Created By:     **
+[03:11:55] ** [uL]Chris42O    **
+[03:11:55] ** [uL]Slice       **
+[03:11:55] ** [uL]Pottus      **
+[03:11:55] *********************
+[03:11:55] No collision data found.
+[03:11:55] *********************
+[03:11:55]   ColAndreas Loaded
+[03:11:55]    v1.4.0
+[03:11:55] *********************
+[03:11:55]   Loaded.
+[03:11:55]  Loaded 12 plugins.
+
+[03:11:55] 
+[03:11:55] Ban list
+[03:11:55] --------
+[03:11:55]  Loaded: samp.ban
+[03:11:55] 
+[03:11:55] 
+[03:11:55] Filterscripts
+[03:11:55] ---------------
+[03:11:55]   Loading filterscript 'Buttons.amx'...
+[03:11:55]   Loading filterscript 'Mapping.amx'...
+[03:11:55]    Greenland Project Mapping
+[03:11:55]   Loaded 2 filterscripts.
+
+[03:11:55]  
+[03:11:55]  
+[03:11:55]  
+[03:11:55]  ======================================= 
+[03:11:55]  |                                     | 
+[03:11:55]  |        YSI version 4.00.0001        | 
+[03:11:55]  |        By Alex "Y_Less" Cole        | 
+[03:11:55]  |                                     | 
+[03:11:55]  ======================================= 
+[03:11:55]  
+[03:12:01] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:12:01] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:12:01] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[03:12:01] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[03:12:01]  
+[03:12:01] --------------------------------------
+[03:12:01]  Anticheat Nex-AC loaded!
+[03:12:01]  Anticheat version: 1.9.66
+[03:12:01]  Author: Nexius
+[03:12:01] --------------------------------------
+
+[03:12:01] MySQL connection is successful.
+[03:12:01] EnableTirePopping() function is removed.
+[03:12:01] Machine Berhasil Dimuat
+[03:12:01] [Objects]: 28040 Loaded.
+[03:12:01] Number of vehicle models: 8
+[03:12:02] [Server] Loaded Data Server...
+[03:12:02] [Server] 5025275 Server Money
+[03:12:02] [Doors]: 35 Loaded.
+[03:12:02] [Houses]: 36 Loaded.
+[03:12:02] [Business]: 10 Loaded.
+[03:12:02] [Lockers]: 8 Loaded.
+[03:12:02] [Gas Station]: 9 Loaded.
+[03:12:02] [ATM]: 5 Loaded.
+[03:12:02] [Gate]: 22 Loaded.
+[03:12:02] [Trees]: 13 Loaded.
+[03:12:02] [Ore]: 35 Loaded.
+[03:12:02] [SpeedCam]: 7 Loaded.
+[03:12:02] [Actor] Number of Actor loaded: 10.
+[03:12:02] [Database: Loaded] toll gate data (11 count)
+[03:12:02] [DEALER] Number of loaded : 1
+[03:12:02] [Garkot]: 9 Loaded.
+[03:12:02] [HUNT-DEERS] 12 Loaded.
+[03:12:02] *** [Database: Loaded] furnstore data (4 count).
+[03:12:02] *** [Database: Loaded] furnobject data (160 count).
+[03:12:02] *** [Database: Loaded] flat data loaded (2 count)
+[03:12:02] *** [Database: Loaded] flat room data loaded (1 count)
+[03:12:36] [connection] incoming connection: 127.0.0.1:62046 id: 0
+[03:12:36] [join] Drake has joined the server (0:127.0.0.1)
+[03:12:46] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[03:12:46] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[03:12:48] [nick] Drake nick changed to Morgan_Drake
+[03:12:48] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[03:12:48] [Vehicles] Loaded: Morgan_Drake(0)
+[03:12:58] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[03:12:59] [nick] Morgan_Drake nick changed to Drake
+[03:12:59] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[03:14:32] password = ""  (string)
+[03:14:32] 
+[03:14:32] Server Plugins
+[03:14:32] --------------
+[03:14:32]  Loading plugin: crashdetect
+[03:14:32]   CrashDetect plugin 4.19.4
+[03:14:32]   Loaded.
+[03:14:32]  Loading plugin: sscanf
+[03:14:32] 
+[03:14:32]  ===============================
+[03:14:32] 
+[03:14:32]       sscanf plugin loaded.     
+[03:14:32] 
+[03:14:32]          Version: 2.13.8
+[03:14:32] 
+[03:14:32]    (c) 2022 Alex "Y_Less" Cole  
+[03:14:32] 
+[03:14:32]  ===============================
+[03:14:32] 
+[03:14:32]   Loaded.
+[03:14:32]  Loading plugin: streamer
+[03:14:32] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[03:14:32]   Loaded.
+[03:14:32]  Loading plugin: pawncmd
+[03:14:32] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[03:14:32]   Loaded.
+[03:14:32]  Loading plugin: pawn-memory
+[03:14:32] ========================
+[03:14:32] = Memory access plugin =
+[03:14:32] =       Made by BigETI =
+[03:14:32] = Loaded!              =
+[03:14:32] ========================
+[03:14:32]   Loaded.
+[03:14:32]  Loading plugin: mysql
+[03:14:32]  >> plugin.mysql: R41-4 successfully loaded.
+[03:14:32]   Loaded.
+[03:14:32]  Loading plugin: gvar
+[03:14:32] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[03:14:32]   Loaded.
+[03:14:32]  Loading plugin: samp-compat
+[03:14:32]   -- samp-compat for 0.3.7-R2 initialized
+[03:14:32]   Loaded.
+[03:14:32]  Loading plugin: profiler
+[03:14:32]   Profiler plugin 2.15.3
+[03:14:32]   Loaded.
+[03:14:32]  Loading plugin: textdraw-streamer
+[03:14:32] 
+[03:14:32]  =================================
+[03:14:32]  |                               |
+[03:14:32]  |    textdraw-streamer v2.0.3   |
+[03:14:32]  |            Loaded             |
+[03:14:32]  |                               |
+[03:14:32]  |  Coding:                      |
+[03:14:32]  |                               |
+[03:14:32]  |  Burak (Nexor)                |
+[03:14:32]  |                               |
+[03:14:32]  |  Compiled:                    |
+[03:14:32]  |                               |
+[03:14:32]  |  29.09.2023, 16:49:07         |
+[03:14:32]  |                               |
+[03:14:32]  |  Github:                      |
+[03:14:32]  |                               |
+[03:14:32]  |  github.com/nexquery          |
+[03:14:32]  |                               |
+[03:14:32]  |  Discord:                     |
+[03:14:32]  |                               |
+[03:14:32]  |  benburakya - Nexor#4730      |
+[03:14:32]  |                               |
+[03:14:32]  =================================
+[03:14:32] 
+[03:14:33]   Loaded.
+[03:14:33]  Loading plugin: bscrashfix
+[03:14:33] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[03:14:33] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[03:14:33]   Loaded.
+[03:14:33]  Loading plugin: ColAndreas
+[03:14:33] *********************
+[03:14:33] ** Created By:     **
+[03:14:33] ** [uL]Chris42O    **
+[03:14:33] ** [uL]Slice       **
+[03:14:33] ** [uL]Pottus      **
+[03:14:33] *********************
+[03:14:33] No collision data found.
+[03:14:33] *********************
+[03:14:33]   ColAndreas Loaded
+[03:14:33]    v1.4.0
+[03:14:33] *********************
+[03:14:33]   Loaded.
+[03:14:33]  Loaded 12 plugins.
+
+[03:14:33] 
+[03:14:33] Ban list
+[03:14:33] --------
+[03:14:33]  Loaded: samp.ban
+[03:14:33] 
+[03:14:33] 
+[03:14:33] Filterscripts
+[03:14:33] ---------------
+[03:14:33]   Loading filterscript 'Buttons.amx'...
+[03:14:33]   Loading filterscript 'Mapping.amx'...
+[03:14:33]    Greenland Project Mapping
+[03:14:33]   Loaded 2 filterscripts.
+
+[03:14:33]  
+[03:14:33]  
+[03:14:33]  
+[03:14:33]  ======================================= 
+[03:14:33]  |                                     | 
+[03:14:33]  |        YSI version 4.00.0001        | 
+[03:14:33]  |        By Alex "Y_Less" Cole        | 
+[03:14:33]  |                                     | 
+[03:14:33]  ======================================= 
+[03:14:33]  
+[03:14:38] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:14:38] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:14:38] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[03:14:38] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[03:14:38]  
+[03:14:38] --------------------------------------
+[03:14:38]  Anticheat Nex-AC loaded!
+[03:14:38]  Anticheat version: 1.9.66
+[03:14:38]  Author: Nexius
+[03:14:38] --------------------------------------
+
+[03:14:38] MySQL connection is successful.
+[03:14:38] EnableTirePopping() function is removed.
+[03:14:38] Machine Berhasil Dimuat
+[03:14:38] [Objects]: 28040 Loaded.
+[03:14:38] Number of vehicle models: 8
+[03:14:38] [Server] Loaded Data Server...
+[03:14:38] [Server] 5025275 Server Money
+[03:14:38] [Doors]: 35 Loaded.
+[03:14:38] [Houses]: 36 Loaded.
+[03:14:38] [Business]: 10 Loaded.
+[03:14:38] [Lockers]: 8 Loaded.
+[03:14:38] [Gas Station]: 9 Loaded.
+[03:14:38] [ATM]: 5 Loaded.
+[03:14:38] [Gate]: 22 Loaded.
+[03:14:38] [Trees]: 13 Loaded.
+[03:14:38] [Ore]: 35 Loaded.
+[03:14:38] [SpeedCam]: 7 Loaded.
+[03:14:38] [Actor] Number of Actor loaded: 10.
+[03:14:38] [Database: Loaded] toll gate data (11 count)
+[03:14:38] [DEALER] Number of loaded : 1
+[03:14:38] [Garkot]: 9 Loaded.
+[03:14:38] [HUNT-DEERS] 12 Loaded.
+[03:14:38] *** [Database: Loaded] furnstore data (4 count).
+[03:14:38] *** [Database: Loaded] furnobject data (160 count).
+[03:14:38] *** [Database: Loaded] flat data loaded (2 count)
+[03:14:38] *** [Database: Loaded] flat room data loaded (1 count)
+[03:15:13] [connection] incoming connection: 127.0.0.1:58119 id: 0
+[03:15:13] [join] Drake has joined the server (0:127.0.0.1)
+[03:15:21] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[03:15:21] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[03:15:22] [nick] Drake nick changed to Morgan_Drake
+[03:15:22] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[03:15:22] [Vehicles] Loaded: Morgan_Drake(0)
+[03:15:30] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[03:15:44] [nick] Morgan_Drake nick changed to Drake
+[03:15:44] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[03:21:49] password = ""  (string)
+[03:21:49] 
+[03:21:49] Server Plugins
+[03:21:49] --------------
+[03:21:49]  Loading plugin: crashdetect
+[03:21:49]   CrashDetect plugin 4.19.4
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: sscanf
+[03:21:49] 
+[03:21:49]  ===============================
+[03:21:49] 
+[03:21:49]       sscanf plugin loaded.     
+[03:21:49] 
+[03:21:49]          Version: 2.13.8
+[03:21:49] 
+[03:21:49]    (c) 2022 Alex "Y_Less" Cole  
+[03:21:49] 
+[03:21:49]  ===============================
+[03:21:49] 
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: streamer
+[03:21:49] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: pawncmd
+[03:21:49] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: pawn-memory
+[03:21:49] ========================
+[03:21:49] = Memory access plugin =
+[03:21:49] =       Made by BigETI =
+[03:21:49] = Loaded!              =
+[03:21:49] ========================
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: mysql
+[03:21:49]  >> plugin.mysql: R41-4 successfully loaded.
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: gvar
+[03:21:49] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: samp-compat
+[03:21:49]   -- samp-compat for 0.3.7-R2 initialized
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: profiler
+[03:21:49]   Profiler plugin 2.15.3
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: textdraw-streamer
+[03:21:49] 
+[03:21:49]  =================================
+[03:21:49]  |                               |
+[03:21:49]  |    textdraw-streamer v2.0.3   |
+[03:21:49]  |            Loaded             |
+[03:21:49]  |                               |
+[03:21:49]  |  Coding:                      |
+[03:21:49]  |                               |
+[03:21:49]  |  Burak (Nexor)                |
+[03:21:49]  |                               |
+[03:21:49]  |  Compiled:                    |
+[03:21:49]  |                               |
+[03:21:49]  |  29.09.2023, 16:49:07         |
+[03:21:49]  |                               |
+[03:21:49]  |  Github:                      |
+[03:21:49]  |                               |
+[03:21:49]  |  github.com/nexquery          |
+[03:21:49]  |                               |
+[03:21:49]  |  Discord:                     |
+[03:21:49]  |                               |
+[03:21:49]  |  benburakya - Nexor#4730      |
+[03:21:49]  |                               |
+[03:21:49]  =================================
+[03:21:49] 
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: bscrashfix
+[03:21:49] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[03:21:49] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[03:21:49]   Loaded.
+[03:21:49]  Loading plugin: ColAndreas
+[03:21:49] *********************
+[03:21:49] ** Created By:     **
+[03:21:49] ** [uL]Chris42O    **
+[03:21:49] ** [uL]Slice       **
+[03:21:49] ** [uL]Pottus      **
+[03:21:49] *********************
+[03:21:49] No collision data found.
+[03:21:49] *********************
+[03:21:49]   ColAndreas Loaded
+[03:21:49]    v1.4.0
+[03:21:49] *********************
+[03:21:49]   Loaded.
+[03:21:49]  Loaded 12 plugins.
+
+[03:21:49] 
+[03:21:49] Ban list
+[03:21:49] --------
+[03:21:49]  Loaded: samp.ban
+[03:21:49] 
+[03:21:49] 
+[03:21:49] Filterscripts
+[03:21:49] ---------------
+[03:21:49]   Loading filterscript 'Buttons.amx'...
+[03:21:49]   Loading filterscript 'Mapping.amx'...
+[03:21:49]    Greenland Project Mapping
+[03:21:49]   Loaded 2 filterscripts.
+
+[03:21:49]  
+[03:21:49]  
+[03:21:49]  
+[03:21:49]  ======================================= 
+[03:21:49]  |                                     | 
+[03:21:49]  |        YSI version 4.00.0001        | 
+[03:21:49]  |        By Alex "Y_Less" Cole        | 
+[03:21:49]  |                                     | 
+[03:21:49]  ======================================= 
+[03:21:49]  
+[03:21:54] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:21:54] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[03:21:54] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[03:21:54] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[03:21:54]  
+[03:21:54] --------------------------------------
+[03:21:54]  Anticheat Nex-AC loaded!
+[03:21:54]  Anticheat version: 1.9.66
+[03:21:54]  Author: Nexius
+[03:21:54] --------------------------------------
+
+[03:21:54] MySQL connection is successful.
+[03:21:54] EnableTirePopping() function is removed.
+[03:21:54] Machine Berhasil Dimuat
+[03:21:54] [Objects]: 28040 Loaded.
+[03:21:54] Number of vehicle models: 8
+[03:21:55] [Server] Loaded Data Server...
+[03:21:55] [Server] 5025275 Server Money
+[03:21:55] [Doors]: 35 Loaded.
+[03:21:55] [Houses]: 36 Loaded.
+[03:21:55] [Business]: 10 Loaded.
+[03:21:55] [Lockers]: 8 Loaded.
+[03:21:55] [Gas Station]: 9 Loaded.
+[03:21:55] [ATM]: 5 Loaded.
+[03:21:55] [Gate]: 22 Loaded.
+[03:21:55] [Trees]: 13 Loaded.
+[03:21:55] [Ore]: 35 Loaded.
+[03:21:55] [SpeedCam]: 7 Loaded.
+[03:21:55] [Actor] Number of Actor loaded: 10.
+[03:21:55] [Database: Loaded] toll gate data (11 count)
+[03:21:55] [DEALER] Number of loaded : 1
+[03:21:55] [Garkot]: 9 Loaded.
+[03:21:55] [HUNT-DEERS] 12 Loaded.
+[03:21:55] *** [Database: Loaded] furnstore data (4 count).
+[03:21:55] *** [Database: Loaded] furnobject data (160 count).
+[03:21:55] *** [Database: Loaded] flat data loaded (2 count)
+[03:21:55] *** [Database: Loaded] flat room data loaded (1 count)
+[03:22:25] [connection] incoming connection: 127.0.0.1:62775 id: 0
+[03:22:25] [join] Drake has joined the server (0:127.0.0.1)
+[03:22:53] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[03:22:53] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[03:22:54] [nick] Drake nick changed to Morgan_Drake
+[03:22:54] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[03:22:54] [Vehicles] Loaded: Morgan_Drake(0)
+[03:23:04] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[03:23:34] [nick] Morgan_Drake nick changed to Drake
+[03:23:34] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[04:28:28] password = ""  (string)
+[04:28:28] 
+[04:28:28] Server Plugins
+[04:28:28] --------------
+[04:28:28]  Loading plugin: crashdetect
+[04:28:28]   CrashDetect plugin 4.19.4
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: sscanf
+[04:28:28] 
+[04:28:28]  ===============================
+[04:28:28] 
+[04:28:28]       sscanf plugin loaded.     
+[04:28:28] 
+[04:28:28]          Version: 2.13.8
+[04:28:28] 
+[04:28:28]    (c) 2022 Alex "Y_Less" Cole  
+[04:28:28] 
+[04:28:28]  ===============================
+[04:28:28] 
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: streamer
+[04:28:28] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: pawncmd
+[04:28:28] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: pawn-memory
+[04:28:28] ========================
+[04:28:28] = Memory access plugin =
+[04:28:28] =       Made by BigETI =
+[04:28:28] = Loaded!              =
+[04:28:28] ========================
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: mysql
+[04:28:28]  >> plugin.mysql: R41-4 successfully loaded.
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: gvar
+[04:28:28] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: samp-compat
+[04:28:28]   -- samp-compat for 0.3.7-R2 initialized
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: profiler
+[04:28:28]   Profiler plugin 2.15.3
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: textdraw-streamer
+[04:28:28] 
+[04:28:28]  =================================
+[04:28:28]  |                               |
+[04:28:28]  |    textdraw-streamer v2.0.3   |
+[04:28:28]  |            Loaded             |
+[04:28:28]  |                               |
+[04:28:28]  |  Coding:                      |
+[04:28:28]  |                               |
+[04:28:28]  |  Burak (Nexor)                |
+[04:28:28]  |                               |
+[04:28:28]  |  Compiled:                    |
+[04:28:28]  |                               |
+[04:28:28]  |  29.09.2023, 16:49:07         |
+[04:28:28]  |                               |
+[04:28:28]  |  Github:                      |
+[04:28:28]  |                               |
+[04:28:28]  |  github.com/nexquery          |
+[04:28:28]  |                               |
+[04:28:28]  |  Discord:                     |
+[04:28:28]  |                               |
+[04:28:28]  |  benburakya - Nexor#4730      |
+[04:28:28]  |                               |
+[04:28:28]  =================================
+[04:28:28] 
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: bscrashfix
+[04:28:28] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[04:28:28] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[04:28:28]   Loaded.
+[04:28:28]  Loading plugin: ColAndreas
+[04:28:28] *********************
+[04:28:28] ** Created By:     **
+[04:28:28] ** [uL]Chris42O    **
+[04:28:28] ** [uL]Slice       **
+[04:28:28] ** [uL]Pottus      **
+[04:28:28] *********************
+[04:28:28] No collision data found.
+[04:28:28] *********************
+[04:28:28]   ColAndreas Loaded
+[04:28:28]    v1.4.0
+[04:28:28] *********************
+[04:28:28]   Loaded.
+[04:28:28]  Loaded 12 plugins.
+
+[04:28:28] 
+[04:28:28] Ban list
+[04:28:28] --------
+[04:28:28]  Loaded: samp.ban
+[04:28:28] 
+[04:28:28] 
+[04:28:28] Filterscripts
+[04:28:28] ---------------
+[04:28:28]   Loading filterscript 'Buttons.amx'...
+[04:28:28]   Loading filterscript 'Mapping.amx'...
+[04:28:28]    Greenland Project Mapping
+[04:28:28]   Loaded 2 filterscripts.
+
+[04:28:29]  
+[04:28:29]  
+[04:28:29]  
+[04:28:29]  ======================================= 
+[04:28:29]  |                                     | 
+[04:28:29]  |        YSI version 4.00.0001        | 
+[04:28:29]  |        By Alex "Y_Less" Cole        | 
+[04:28:29]  |                                     | 
+[04:28:29]  ======================================= 
+[04:28:29]  
+[04:28:34] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:28:34] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:28:34] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[04:28:34] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[04:28:34]  
+[04:28:34] --------------------------------------
+[04:28:34]  Anticheat Nex-AC loaded!
+[04:28:34]  Anticheat version: 1.9.66
+[04:28:34]  Author: Nexius
+[04:28:34] --------------------------------------
+
+[04:28:37] MySQL connection is successful.
+[04:28:37] EnableTirePopping() function is removed.
+[04:28:37] Machine Berhasil Dimuat
+[04:28:37] [Objects]: 28040 Loaded.
+[04:28:37] Number of vehicle models: 8
+[04:28:43] [Server] Loaded Data Server...
+[04:28:43] [Server] 5025275 Server Money
+[04:28:43] [Doors]: 35 Loaded.
+[04:28:43] [Houses]: 36 Loaded.
+[04:28:43] [Business]: 10 Loaded.
+[04:28:43] [Lockers]: 8 Loaded.
+[04:28:43] [Gas Station]: 9 Loaded.
+[04:28:43] [ATM]: 5 Loaded.
+[04:28:43] [Gate]: 22 Loaded.
+[04:28:43] [Trees]: 13 Loaded.
+[04:28:43] [Ore]: 35 Loaded.
+[04:28:43] [SpeedCam]: 7 Loaded.
+[04:28:43] [Actor] Number of Actor loaded: 10.
+[04:28:43] [Database: Loaded] toll gate data (11 count)
+[04:28:43] [DEALER] Number of loaded : 1
+[04:28:43] [Garkot]: 9 Loaded.
+[04:28:43] [HUNT-DEERS] 12 Loaded.
+[04:28:43] *** [Database: Loaded] furnstore data (4 count).
+[04:28:43] *** [Database: Loaded] furnobject data (160 count).
+[04:28:43] *** [Database: Loaded] flat data loaded (2 count)
+[04:28:43] *** [Database: Loaded] flat room data loaded (1 count)
+[04:29:43] [connection] incoming connection: 127.0.0.1:52703 id: 0
+[04:29:43] [join] Drake has joined the server (0:127.0.0.1)
+[04:29:52] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[04:29:52] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[04:29:54] [nick] Drake nick changed to Morgan_Drake
+[04:29:54] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[04:29:54] [Vehicles] Loaded: Morgan_Drake(0)
+[04:30:01] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[04:30:08] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[04:30:10] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 3
+[04:30:13] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[04:30:13] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 1
+[04:30:16] [nick] Morgan_Drake nick changed to Drake
+[04:30:16] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[16:20:59] password = ""  (string)
+[16:20:59] 
+[16:20:59] Server Plugins
+[16:20:59] --------------
+[16:20:59]  Loading plugin: crashdetect
+[16:20:59]   CrashDetect plugin 4.19.4
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: sscanf
+[16:20:59] 
+[16:20:59]  ===============================
+[16:20:59] 
+[16:20:59]       sscanf plugin loaded.     
+[16:20:59] 
+[16:20:59]          Version: 2.13.8
+[16:20:59] 
+[16:20:59]    (c) 2022 Alex "Y_Less" Cole  
+[16:20:59] 
+[16:20:59]  ===============================
+[16:20:59] 
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: streamer
+[16:20:59] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: pawncmd
+[16:20:59] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: pawn-memory
+[16:20:59] ========================
+[16:20:59] = Memory access plugin =
+[16:20:59] =       Made by BigETI =
+[16:20:59] = Loaded!              =
+[16:20:59] ========================
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: mysql
+[16:20:59]  >> plugin.mysql: R41-4 successfully loaded.
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: gvar
+[16:20:59] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: samp-compat
+[16:20:59]   -- samp-compat for 0.3.7-R2 initialized
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: profiler
+[16:20:59]   Profiler plugin 2.15.3
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: textdraw-streamer
+[16:20:59] 
+[16:20:59]  =================================
+[16:20:59]  |                               |
+[16:20:59]  |    textdraw-streamer v2.0.3   |
+[16:20:59]  |            Loaded             |
+[16:20:59]  |                               |
+[16:20:59]  |  Coding:                      |
+[16:20:59]  |                               |
+[16:20:59]  |  Burak (Nexor)                |
+[16:20:59]  |                               |
+[16:20:59]  |  Compiled:                    |
+[16:20:59]  |                               |
+[16:20:59]  |  29.09.2023, 16:49:07         |
+[16:20:59]  |                               |
+[16:20:59]  |  Github:                      |
+[16:20:59]  |                               |
+[16:20:59]  |  github.com/nexquery          |
+[16:20:59]  |                               |
+[16:20:59]  |  Discord:                     |
+[16:20:59]  |                               |
+[16:20:59]  |  benburakya - Nexor#4730      |
+[16:20:59]  |                               |
+[16:20:59]  =================================
+[16:20:59] 
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: bscrashfix
+[16:20:59] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[16:20:59] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[16:20:59]   Loaded.
+[16:20:59]  Loading plugin: ColAndreas
+[16:20:59] *********************
+[16:20:59] ** Created By:     **
+[16:20:59] ** [uL]Chris42O    **
+[16:20:59] ** [uL]Slice       **
+[16:20:59] ** [uL]Pottus      **
+[16:20:59] *********************
+[16:20:59] No collision data found.
+[16:20:59] *********************
+[16:20:59]   ColAndreas Loaded
+[16:20:59]    v1.4.0
+[16:20:59] *********************
+[16:20:59]   Loaded.
+[16:20:59]  Loaded 12 plugins.
+
+[16:20:59] 
+[16:20:59] Ban list
+[16:20:59] --------
+[16:20:59]  Loaded: samp.ban
+[16:20:59] 
+[16:20:59] 
+[16:20:59] Filterscripts
+[16:20:59] ---------------
+[16:20:59]   Loading filterscript 'Buttons.amx'...
+[16:20:59]   Loading filterscript 'Mapping.amx'...
+[16:20:59]    Greenland Project Mapping
+[16:20:59]   Loaded 2 filterscripts.
+
+[16:20:59]  
+[16:20:59]  
+[16:20:59]  
+[16:20:59]  ======================================= 
+[16:20:59]  |                                     | 
+[16:20:59]  |        YSI version 4.00.0001        | 
+[16:20:59]  |        By Alex "Y_Less" Cole        | 
+[16:20:59]  |                                     | 
+[16:20:59]  ======================================= 
+[16:20:59]  
+[16:21:04] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[16:21:04] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[16:21:04] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[16:21:04] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[16:21:04]  
+[16:21:04] --------------------------------------
+[16:21:04]  Anticheat Nex-AC loaded!
+[16:21:04]  Anticheat version: 1.9.66
+[16:21:04]  Author: Nexius
+[16:21:04] --------------------------------------
+
+[16:21:04] MySQL connection is successful.
+[16:21:04] EnableTirePopping() function is removed.
+[16:21:04] Machine Berhasil Dimuat
+[16:21:05] [Objects]: 28040 Loaded.
+[16:21:05] Number of vehicle models: 8
+[16:21:08] [Server] Loaded Data Server...
+[16:21:08] [Server] 5025275 Server Money
+[16:21:08] [Doors]: 35 Loaded.
+[16:21:08] [Houses]: 36 Loaded.
+[16:21:08] [Business]: 10 Loaded.
+[16:21:08] [Lockers]: 8 Loaded.
+[16:21:08] [Gas Station]: 9 Loaded.
+[16:21:08] [ATM]: 5 Loaded.
+[16:21:08] [Gate]: 22 Loaded.
+[16:21:08] [Trees]: 13 Loaded.
+[16:21:08] [Ore]: 35 Loaded.
+[16:21:08] [SpeedCam]: 7 Loaded.
+[16:21:08] [Actor] Number of Actor loaded: 10.
+[16:21:08] [Database: Loaded] toll gate data (11 count)
+[16:21:08] [DEALER] Number of loaded : 1
+[16:21:08] [Garkot]: 9 Loaded.
+[16:21:08] [HUNT-DEERS] 12 Loaded.
+[16:21:08] *** [Database: Loaded] furnstore data (4 count).
+[16:21:08] *** [Database: Loaded] furnobject data (160 count).
+[16:21:08] *** [Database: Loaded] flat data loaded (2 count)
+[16:21:08] *** [Database: Loaded] flat room data loaded (1 count)
+[16:22:31] [connection] incoming connection: 127.0.0.1:55035 id: 0
+[16:22:31] [join] Drake has joined the server (0:127.0.0.1)
+[16:22:39] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[16:22:39] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[16:22:40] [nick] Drake nick changed to Morgan_Drake
+[16:22:40] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[16:22:40] [Vehicles] Loaded: Morgan_Drake(0)
+[16:22:51] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[16:22:56] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[16:22:56] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 0
+[16:22:58] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[16:22:59] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 3
+[16:23:01] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[16:23:02] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 2
+[16:23:04] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[16:23:05] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 1
+[16:23:07] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[16:23:07] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 2
+[16:23:11] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 2
+[16:23:12] [OnDialogResponse]: Drake(0) has used dialog id: 63 Listitem: 0
+[16:23:57] [nick] Morgan_Drake nick changed to Drake
+[16:23:58] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[16:32:03] password = ""  (string)
+[16:32:03] 
+[16:32:03] Server Plugins
+[16:32:03] --------------
+[16:32:03]  Loading plugin: crashdetect
+[16:32:03]   CrashDetect plugin 4.19.4
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: sscanf
+[16:32:03] 
+[16:32:03]  ===============================
+[16:32:03] 
+[16:32:03]       sscanf plugin loaded.     
+[16:32:03] 
+[16:32:03]          Version: 2.13.8
+[16:32:03] 
+[16:32:03]    (c) 2022 Alex "Y_Less" Cole  
+[16:32:03] 
+[16:32:03]  ===============================
+[16:32:03] 
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: streamer
+[16:32:03] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: pawncmd
+[16:32:03] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: pawn-memory
+[16:32:03] ========================
+[16:32:03] = Memory access plugin =
+[16:32:03] =       Made by BigETI =
+[16:32:03] = Loaded!              =
+[16:32:03] ========================
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: mysql
+[16:32:03]  >> plugin.mysql: R41-4 successfully loaded.
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: gvar
+[16:32:03] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: samp-compat
+[16:32:03]   -- samp-compat for 0.3.7-R2 initialized
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: profiler
+[16:32:03]   Profiler plugin 2.15.3
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: textdraw-streamer
+[16:32:03] 
+[16:32:03]  =================================
+[16:32:03]  |                               |
+[16:32:03]  |    textdraw-streamer v2.0.3   |
+[16:32:03]  |            Loaded             |
+[16:32:03]  |                               |
+[16:32:03]  |  Coding:                      |
+[16:32:03]  |                               |
+[16:32:03]  |  Burak (Nexor)                |
+[16:32:03]  |                               |
+[16:32:03]  |  Compiled:                    |
+[16:32:03]  |                               |
+[16:32:03]  |  29.09.2023, 16:49:07         |
+[16:32:03]  |                               |
+[16:32:03]  |  Github:                      |
+[16:32:03]  |                               |
+[16:32:03]  |  github.com/nexquery          |
+[16:32:03]  |                               |
+[16:32:03]  |  Discord:                     |
+[16:32:03]  |                               |
+[16:32:03]  |  benburakya - Nexor#4730      |
+[16:32:03]  |                               |
+[16:32:03]  =================================
+[16:32:03] 
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: bscrashfix
+[16:32:03] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[16:32:03] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[16:32:03]   Loaded.
+[16:32:03]  Loading plugin: ColAndreas
+[16:32:03] *********************
+[16:32:03] ** Created By:     **
+[16:32:03] ** [uL]Chris42O    **
+[16:32:03] ** [uL]Slice       **
+[16:32:03] ** [uL]Pottus      **
+[16:32:03] *********************
+[16:32:03] No collision data found.
+[16:32:03] *********************
+[16:32:03]   ColAndreas Loaded
+[16:32:03]    v1.4.0
+[16:32:03] *********************
+[16:32:03]   Loaded.
+[16:32:03]  Loaded 12 plugins.
+
+[16:32:03] 
+[16:32:03] Ban list
+[16:32:03] --------
+[16:32:03]  Loaded: samp.ban
+[16:32:03] 
+[16:32:03] 
+[16:32:03] Filterscripts
+[16:32:03] ---------------
+[16:32:03]   Loading filterscript 'Buttons.amx'...
+[16:32:03]   Loading filterscript 'Mapping.amx'...
+[16:32:03]    Greenland Project Mapping
+[16:32:03]   Loaded 2 filterscripts.
+
+[16:32:03]  
+[16:32:03]  
+[16:32:03]  
+[16:32:03]  ======================================= 
+[16:32:03]  |                                     | 
+[16:32:03]  |        YSI version 4.00.0001        | 
+[16:32:03]  |        By Alex "Y_Less" Cole        | 
+[16:32:03]  |                                     | 
+[16:32:03]  ======================================= 
+[16:32:03]  
+[16:32:08] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[16:32:08] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[16:32:08] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[16:32:08] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[16:32:08]  
+[16:32:08] --------------------------------------
+[16:32:08]  Anticheat Nex-AC loaded!
+[16:32:08]  Anticheat version: 1.9.66
+[16:32:08]  Author: Nexius
+[16:32:08] --------------------------------------
+
+[16:32:08] MySQL connection is successful.
+[16:32:08] EnableTirePopping() function is removed.
+[16:32:09] Machine Berhasil Dimuat
+[16:32:09] [Objects]: 28040 Loaded.
+[16:32:09] Number of vehicle models: 8
+[16:32:09] [Server] Loaded Data Server...
+[16:32:09] [Server] 5025275 Server Money
+[16:32:09] [Doors]: 35 Loaded.
+[16:32:09] [Houses]: 36 Loaded.
+[16:32:09] [Business]: 10 Loaded.
+[16:32:09] [Lockers]: 8 Loaded.
+[16:32:09] [Gas Station]: 9 Loaded.
+[16:32:09] [ATM]: 5 Loaded.
+[16:32:09] [Gate]: 22 Loaded.
+[16:32:09] [Trees]: 13 Loaded.
+[16:32:09] [Ore]: 35 Loaded.
+[16:32:09] [SpeedCam]: 7 Loaded.
+[16:32:09] [Actor] Number of Actor loaded: 10.
+[16:32:09] [Database: Loaded] toll gate data (11 count)
+[16:32:09] [DEALER] Number of loaded : 1
+[16:32:09] [Garkot]: 9 Loaded.
+[16:32:09] [HUNT-DEERS] 12 Loaded.
+[16:32:09] *** [Database: Loaded] furnstore data (4 count).
+[16:32:09] *** [Database: Loaded] furnobject data (160 count).
+[16:32:09] *** [Database: Loaded] flat data loaded (2 count)
+[16:32:09] *** [Database: Loaded] flat room data loaded (1 count)
+[16:32:36] [connection] incoming connection: 127.0.0.1:56955 id: 0
+[16:32:36] [join] Drake has joined the server (0:127.0.0.1)
+[16:32:46] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[16:32:46] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[16:32:47] [nick] Drake nick changed to Morgan_Drake
+[16:32:47] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[16:32:47] [Vehicles] Loaded: Morgan_Drake(0)
+[16:32:55] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[16:33:37] [OnDialogResponse]: Drake(0) has used dialog id: 328 Listitem: 1
+[16:33:38] [OnDialogResponse]: Drake(0) has used dialog id: 329 Listitem: 3
+[16:33:39] [OnDialogResponse]: Drake(0) has used dialog id: 31 Listitem: -1
+[16:33:43] [OnDialogResponse]: Drake(0) has used dialog id: 164 Listitem: 2
+[16:33:44] [OnDialogResponse]: Drake(0) has used dialog id: 170 Listitem: 6
+[16:33:53] [nick] Morgan_Drake nick changed to Drake
+[16:36:30] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[04:31:05] password = ""  (string)
+[04:31:05] 
+[04:31:05] Server Plugins
+[04:31:05] --------------
+[04:31:05]  Loading plugin: crashdetect
+[04:31:06]   CrashDetect plugin 4.19.4
+[04:31:06]   Loaded.
+[04:31:06]  Loading plugin: sscanf
+[04:31:06] 
+[04:31:06]  ===============================
+[04:31:06] 
+[04:31:06]       sscanf plugin loaded.     
+[04:31:06] 
+[04:31:06]          Version: 2.13.8
+[04:31:06] 
+[04:31:06]    (c) 2022 Alex "Y_Less" Cole  
+[04:31:06] 
+[04:31:06]  ===============================
+[04:31:06] 
+[04:31:06]   Loaded.
+[04:31:06]  Loading plugin: streamer
+[04:31:06] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[04:31:06]   Loaded.
+[04:31:06]  Loading plugin: pawncmd
+[04:31:06] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[04:31:06]   Loaded.
+[04:31:06]  Loading plugin: pawn-memory
+[04:31:06] ========================
+[04:31:06] = Memory access plugin =
+[04:31:06] =       Made by BigETI =
+[04:31:06] = Loaded!              =
+[04:31:06] ========================
+[04:31:06]   Loaded.
+[04:31:06]  Loading plugin: mysql
+[04:31:07]  >> plugin.mysql: R41-4 successfully loaded.
+[04:31:07]   Loaded.
+[04:31:07]  Loading plugin: gvar
+[04:31:08] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[04:31:08]   Loaded.
+[04:31:08]  Loading plugin: samp-compat
+[04:31:08]   -- samp-compat for 0.3.7-R2 initialized
+[04:31:08]   Loaded.
+[04:31:08]  Loading plugin: profiler
+[04:31:08]   Profiler plugin 2.15.3
+[04:31:08]   Loaded.
+[04:31:08]  Loading plugin: textdraw-streamer
+[04:31:08] 
+[04:31:08]  =================================
+[04:31:08]  |                               |
+[04:31:08]  |    textdraw-streamer v2.0.3   |
+[04:31:08]  |            Loaded             |
+[04:31:08]  |                               |
+[04:31:08]  |  Coding:                      |
+[04:31:08]  |                               |
+[04:31:08]  |  Burak (Nexor)                |
+[04:31:08]  |                               |
+[04:31:08]  |  Compiled:                    |
+[04:31:08]  |                               |
+[04:31:08]  |  29.09.2023, 16:49:07         |
+[04:31:08]  |                               |
+[04:31:08]  |  Github:                      |
+[04:31:08]  |                               |
+[04:31:08]  |  github.com/nexquery          |
+[04:31:08]  |                               |
+[04:31:08]  |  Discord:                     |
+[04:31:08]  |                               |
+[04:31:08]  |  benburakya - Nexor#4730      |
+[04:31:08]  |                               |
+[04:31:08]  =================================
+[04:31:08] 
+[04:31:08]   Loaded.
+[04:31:08]  Loading plugin: bscrashfix
+[04:31:08] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[04:31:08] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[04:31:08]   Loaded.
+[04:31:08]  Loading plugin: ColAndreas
+[04:31:08] *********************
+[04:31:08] ** Created By:     **
+[04:31:08] ** [uL]Chris42O    **
+[04:31:08] ** [uL]Slice       **
+[04:31:08] ** [uL]Pottus      **
+[04:31:08] *********************
+[04:31:08] No collision data found.
+[04:31:08] *********************
+[04:31:08]   ColAndreas Loaded
+[04:31:08]    v1.4.0
+[04:31:08] *********************
+[04:31:08]   Loaded.
+[04:31:08]  Loaded 12 plugins.
+
+[04:31:08] 
+[04:31:08] Ban list
+[04:31:08] --------
+[04:31:08]  Loaded: samp.ban
+[04:31:08] 
+[04:31:08] 
+[04:31:08] Filterscripts
+[04:31:08] ---------------
+[04:31:08]   Loading filterscript 'Buttons.amx'...
+[04:31:09]   Loading filterscript 'Mapping.amx'...
+[04:31:09]    Greenland Project Mapping
+[04:31:09]   Loaded 2 filterscripts.
+
+[04:31:10]  
+[04:31:10]  
+[04:31:10]  
+[04:31:10]  ======================================= 
+[04:31:10]  |                                     | 
+[04:31:10]  |        YSI version 4.00.0001        | 
+[04:31:10]  |        By Alex "Y_Less" Cole        | 
+[04:31:10]  |                                     | 
+[04:31:10]  ======================================= 
+[04:31:10]  
+[04:31:15] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:31:15] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:31:15] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[04:31:15] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[04:31:15]  
+[04:31:15] --------------------------------------
+[04:31:15]  Anticheat Nex-AC loaded!
+[04:31:15]  Anticheat version: 1.9.66
+[04:31:15]  Author: Nexius
+[04:31:15] --------------------------------------
+
+[04:31:18] MySQL connection is successful.
+[04:31:18] EnableTirePopping() function is removed.
+[04:31:18] Machine Berhasil Dimuat
+[04:31:18] [Objects]: 28040 Loaded.
+[04:31:18] Number of vehicle models: 8
+[04:31:24] [Server] Loaded Data Server...
+[04:31:24] [Server] 5025275 Server Money
+[04:31:24] [Doors]: 35 Loaded.
+[04:31:24] [Houses]: 36 Loaded.
+[04:31:24] [Business]: 10 Loaded.
+[04:31:24] [Lockers]: 8 Loaded.
+[04:31:24] [Gas Station]: 9 Loaded.
+[04:31:24] [ATM]: 5 Loaded.
+[04:31:24] [Gate]: 22 Loaded.
+[04:31:24] [Trees]: 13 Loaded.
+[04:31:24] [Ore]: 35 Loaded.
+[04:31:25] [SpeedCam]: 7 Loaded.
+[04:31:25] [Actor] Number of Actor loaded: 10.
+[04:31:25] [Database: Loaded] toll gate data (11 count)
+[04:31:25] [DEALER] Number of loaded : 1
+[04:31:25] [Garkot]: 9 Loaded.
+[04:31:25] [HUNT-DEERS] 12 Loaded.
+[04:31:26] *** [Database: Loaded] furnstore data (4 count).
+[04:31:26] *** [Database: Loaded] furnobject data (160 count).
+[04:31:26] *** [Database: Loaded] flat data loaded (2 count)
+[04:31:26] *** [Database: Loaded] flat room data loaded (1 count)
+[04:33:18] [connection] incoming connection: 127.0.0.1:60584 id: 0
+[04:33:18] [join] Drake has joined the server (0:127.0.0.1)
+[04:33:29] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[04:33:29] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[04:33:32] [nick] Drake nick changed to Morgan_Drake
+[04:33:32] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[04:33:32] [Vehicles] Loaded: Morgan_Drake(0)
+[04:33:44] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[04:34:09] [OnDialogResponse]: Drake(0) has used dialog id: 62 Listitem: 1
+[04:34:25] [nick] Morgan_Drake nick changed to Drake
+[04:34:28] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[04:42:55] password = ""  (string)
+[04:42:55] 
+[04:42:55] Server Plugins
+[04:42:55] --------------
+[04:42:55]  Loading plugin: crashdetect
+[04:42:55]   CrashDetect plugin 4.19.4
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: sscanf
+[04:42:55] 
+[04:42:55]  ===============================
+[04:42:55] 
+[04:42:55]       sscanf plugin loaded.     
+[04:42:55] 
+[04:42:55]          Version: 2.13.8
+[04:42:55] 
+[04:42:55]    (c) 2022 Alex "Y_Less" Cole  
+[04:42:55] 
+[04:42:55]  ===============================
+[04:42:55] 
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: streamer
+[04:42:55] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: pawncmd
+[04:42:55] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: pawn-memory
+[04:42:55] ========================
+[04:42:55] = Memory access plugin =
+[04:42:55] =       Made by BigETI =
+[04:42:55] = Loaded!              =
+[04:42:55] ========================
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: mysql
+[04:42:55]  >> plugin.mysql: R41-4 successfully loaded.
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: gvar
+[04:42:55] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: samp-compat
+[04:42:55]   -- samp-compat for 0.3.7-R2 initialized
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: profiler
+[04:42:55]   Profiler plugin 2.15.3
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: textdraw-streamer
+[04:42:55] 
+[04:42:55]  =================================
+[04:42:55]  |                               |
+[04:42:55]  |    textdraw-streamer v2.0.3   |
+[04:42:55]  |            Loaded             |
+[04:42:55]  |                               |
+[04:42:55]  |  Coding:                      |
+[04:42:55]  |                               |
+[04:42:55]  |  Burak (Nexor)                |
+[04:42:55]  |                               |
+[04:42:55]  |  Compiled:                    |
+[04:42:55]  |                               |
+[04:42:55]  |  29.09.2023, 16:49:07         |
+[04:42:55]  |                               |
+[04:42:55]  |  Github:                      |
+[04:42:55]  |                               |
+[04:42:55]  |  github.com/nexquery          |
+[04:42:55]  |                               |
+[04:42:55]  |  Discord:                     |
+[04:42:55]  |                               |
+[04:42:55]  |  benburakya - Nexor#4730      |
+[04:42:55]  |                               |
+[04:42:55]  =================================
+[04:42:55] 
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: bscrashfix
+[04:42:55] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[04:42:55] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[04:42:55]   Loaded.
+[04:42:55]  Loading plugin: ColAndreas
+[04:42:55] *********************
+[04:42:55] ** Created By:     **
+[04:42:55] ** [uL]Chris42O    **
+[04:42:55] ** [uL]Slice       **
+[04:42:55] ** [uL]Pottus      **
+[04:42:55] *********************
+[04:42:55] No collision data found.
+[04:42:55] *********************
+[04:42:55]   ColAndreas Loaded
+[04:42:55]    v1.4.0
+[04:42:55] *********************
+[04:42:55]   Loaded.
+[04:42:55]  Loaded 12 plugins.
+
+[04:42:55] 
+[04:42:55] Ban list
+[04:42:55] --------
+[04:42:55]  Loaded: samp.ban
+[04:42:55] 
+[04:42:55] 
+[04:42:55] Filterscripts
+[04:42:55] ---------------
+[04:42:55]   Loading filterscript 'Buttons.amx'...
+[04:42:56]   Loading filterscript 'Mapping.amx'...
+[04:42:56]    Greenland Project Mapping
+[04:42:56]   Loaded 2 filterscripts.
+
+[04:42:56]  
+[04:42:56]  
+[04:42:56]  
+[04:42:56]  ======================================= 
+[04:42:56]  |                                     | 
+[04:42:56]  |        YSI version 4.00.0001        | 
+[04:42:56]  |        By Alex "Y_Less" Cole        | 
+[04:42:56]  |                                     | 
+[04:42:56]  ======================================= 
+[04:42:56]  
+[04:43:02] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:43:02] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[04:43:02] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[04:43:02] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[04:43:02]  
+[04:43:02] --------------------------------------
+[04:43:02]  Anticheat Nex-AC loaded!
+[04:43:02]  Anticheat version: 1.9.66
+[04:43:02]  Author: Nexius
+[04:43:02] --------------------------------------
+
+[04:43:03] MySQL connection is successful.
+[04:43:03] EnableTirePopping() function is removed.
+[04:43:03] Machine Berhasil Dimuat
+[04:43:03] [Objects]: 28040 Loaded.
+[04:43:03] Number of vehicle models: 8
+[04:43:05] [Server] Loaded Data Server...
+[04:43:05] [Server] 5025275 Server Money
+[04:43:05] [Doors]: 35 Loaded.
+[04:43:05] [Houses]: 36 Loaded.
+[04:43:05] [Business]: 10 Loaded.
+[04:43:05] [Lockers]: 8 Loaded.
+[04:43:05] [Gas Station]: 9 Loaded.
+[04:43:05] [ATM]: 5 Loaded.
+[04:43:05] [Gate]: 22 Loaded.
+[04:43:05] [Trees]: 13 Loaded.
+[04:43:05] [Ore]: 35 Loaded.
+[04:43:05] [SpeedCam]: 7 Loaded.
+[04:43:05] [Actor] Number of Actor loaded: 10.
+[04:43:05] [Database: Loaded] toll gate data (11 count)
+[04:43:05] [DEALER] Number of loaded : 1
+[04:43:05] [Garkot]: 9 Loaded.
+[04:43:05] [HUNT-DEERS] 12 Loaded.
+[04:43:05] *** [Database: Loaded] furnstore data (4 count).
+[04:43:05] *** [Database: Loaded] furnobject data (160 count).
+[04:43:05] *** [Database: Loaded] flat data loaded (2 count)
+[04:43:05] *** [Database: Loaded] flat room data loaded (1 count)
+[04:44:13] [connection] incoming connection: 127.0.0.1:53185 id: 0
+[04:44:14] [join] Drake has joined the server (0:127.0.0.1)
+[04:44:21] [LOGIN] Drake(0) berhasil login dengan password(raihangg123)
+[04:44:21] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: -1
+[04:44:22] [nick] Drake nick changed to Morgan_Drake
+[04:44:22] [OnDialogResponse]: Drake(0) has used dialog id: 32700 Listitem: 0
+[04:44:22] [Vehicles] Loaded: Morgan_Drake(0)
+[04:44:36] [OnDialogResponse]: Drake(0) has used dialog id: 56 Listitem: -1
+[04:44:49] [nick] Morgan_Drake nick changed to Drake
+[04:46:10] [part] Drake has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[02:42:24] password = ""  (string)
+[02:42:24] 
+[02:42:24] Server Plugins
+[02:42:24] --------------
+[02:42:24]  Loading plugin: crashdetect
+[02:42:24]   CrashDetect plugin 4.19.4
+[02:42:24]   Loaded.
+[02:42:24]  Loading plugin: sscanf
+[02:42:24] 
+[02:42:24]  ===============================
+[02:42:24] 
+[02:42:24]       sscanf plugin loaded.     
+[02:42:24] 
+[02:42:24]          Version: 2.13.8
+[02:42:24] 
+[02:42:24]    (c) 2022 Alex "Y_Less" Cole  
+[02:42:24] 
+[02:42:24]  ===============================
+[02:42:24] 
+[02:42:24]   Loaded.
+[02:42:24]  Loading plugin: streamer
+[02:42:24] 
+
+*** Streamer Plugin v2.9.5 by Incognito loaded ***
+
+[02:42:24]   Loaded.
+[02:42:24]  Loading plugin: pawncmd
+[02:42:25] [Pawn.CMD] plugin v3.3.2 by urShadow loaded
+[02:42:25]   Loaded.
+[02:42:25]  Loading plugin: pawn-memory
+[02:42:25] ========================
+[02:42:25] = Memory access plugin =
+[02:42:25] =       Made by BigETI =
+[02:42:25] = Loaded!              =
+[02:42:25] ========================
+[02:42:25]   Loaded.
+[02:42:25]  Loading plugin: mysql
+[02:42:25]  >> plugin.mysql: R41-4 successfully loaded.
+[02:42:25]   Loaded.
+[02:42:25]  Loading plugin: gvar
+[02:42:25] 
+
+*** GVar Plugin v1.3 by Incognito loaded ***
+
+[02:42:25]   Loaded.
+[02:42:25]  Loading plugin: samp-compat
+[02:42:25]   -- samp-compat for 0.3.7-R2 initialized
+[02:42:25]   Loaded.
+[02:42:25]  Loading plugin: profiler
+[02:42:26]   Profiler plugin 2.15.3
+[02:42:26]   Loaded.
+[02:42:26]  Loading plugin: textdraw-streamer
+[02:42:26] 
+[02:42:26]  =================================
+[02:42:26]  |                               |
+[02:42:26]  |    textdraw-streamer v2.0.3   |
+[02:42:26]  |            Loaded             |
+[02:42:26]  |                               |
+[02:42:26]  |  Coding:                      |
+[02:42:26]  |                               |
+[02:42:26]  |  Burak (Nexor)                |
+[02:42:26]  |                               |
+[02:42:26]  |  Compiled:                    |
+[02:42:26]  |                               |
+[02:42:26]  |  29.09.2023, 16:49:07         |
+[02:42:26]  |                               |
+[02:42:26]  |  Github:                      |
+[02:42:26]  |                               |
+[02:42:26]  |  github.com/nexquery          |
+[02:42:26]  |                               |
+[02:42:26]  |  Discord:                     |
+[02:42:26]  |                               |
+[02:42:26]  |  benburakya - Nexor#4730      |
+[02:42:26]  |                               |
+[02:42:26]  =================================
+[02:42:26] 
+[02:42:26]   Loaded.
+[02:42:26]  Loading plugin: bscrashfix
+[02:42:26] 	BitStream Crash Fix plugin by iAmir/IS4 has been successfully loaded
+[02:42:26] 	==== https://github.com/AmyrAhmady/samp-bscrashfix
+[02:42:26]   Loaded.
+[02:42:26]  Loading plugin: ColAndreas
+[02:42:26] *********************
+[02:42:26] ** Created By:     **
+[02:42:26] ** [uL]Chris42O    **
+[02:42:26] ** [uL]Slice       **
+[02:42:26] ** [uL]Pottus      **
+[02:42:26] *********************
+[02:42:26] No collision data found.
+[02:42:26] *********************
+[02:42:26]   ColAndreas Loaded
+[02:42:26]    v1.4.0
+[02:42:26] *********************
+[02:42:26]   Loaded.
+[02:42:26]  Loaded 12 plugins.
+
+[02:42:27] 
+[02:42:27] Ban list
+[02:42:27] --------
+[02:42:27]  Loaded: samp.ban
+[02:42:27] 
+[02:42:27] 
+[02:42:27] Filterscripts
+[02:42:27] ---------------
+[02:42:27]   Loading filterscript 'Buttons.amx'...
+[02:42:28]   Loading filterscript 'Mapping.amx'...
+[02:42:28]    Greenland Project Mapping
+[02:42:28]   Loaded 2 filterscripts.
+
+[02:42:30]  
+[02:42:30]  
+[02:42:30]  
+[02:42:30]  ======================================= 
+[02:42:30]  |                                     | 
+[02:42:30]  |        YSI version 4.00.0001        | 
+[02:42:30]  |        By Alex "Y_Less" Cole        | 
+[02:42:30]  |                                     | 
+[02:42:30]  ======================================= 
+[02:42:30]  
+[02:42:37] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[02:42:37] [Pawn.CMD] PC_RegAlias: invalid unordered_map<K, T> key
+[02:42:37] [ADM] Info: Load 3DTryg v4.8.5 for SA:MP 0.3.7 by Abyss Morgan
+[02:42:37] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3.7 by Abyss Morgan
+[02:42:37]  
+[02:42:37] --------------------------------------
+[02:42:37]  Anticheat Nex-AC loaded!
+[02:42:37]  Anticheat version: 1.9.66
+[02:42:37]  Author: Nexius
+[02:42:37] --------------------------------------
+
+[02:42:37] MySQL connection is successful.
+[02:42:37] EnableTirePopping() function is removed.
+[02:42:37] Machine Berhasil Dimuat
+[02:42:38] [Objects]: 28040 Loaded.
+[02:42:38] Number of vehicle models: 8
+[02:42:41] [Server] Loaded Data Server...
+[02:42:41] [Server] 5025275 Server Money
+[02:42:42] [Doors]: 35 Loaded.
+[02:42:42] [Houses]: 36 Loaded.
+[02:42:42] [Business]: 10 Loaded.
+[02:42:42] [Lockers]: 8 Loaded.
+[02:42:42] [Gas Station]: 9 Loaded.
+[02:42:42] [ATM]: 5 Loaded.
+[02:42:42] [Gate]: 22 Loaded.
+[02:42:42] [Trees]: 13 Loaded.
+[02:42:42] [Ore]: 35 Loaded.
+[02:42:42] [SpeedCam]: 7 Loaded.
+[02:42:42] [Actor] Number of Actor loaded: 10.
+[02:42:42] [Database: Loaded] toll gate data (11 count)
+[02:42:42] [DEALER] Number of loaded : 1
+[02:42:42] [Garkot]: 9 Loaded.
+[02:42:42] [HUNT-DEERS] 12 Loaded.
+[02:42:42] *** [Database: Loaded] furnstore data (4 count).
+[02:42:42] *** [Database: Loaded] furnobject data (160 count).
+[02:42:42] *** [Database: Loaded] flat data loaded (2 count)
+[02:42:42] *** [Database: Loaded] flat room data loaded (1 count)
